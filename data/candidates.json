@@ -1,59 +1,20 @@
 {
-  "updated_at": "2026-12-17T20:22:15.525141+00:00",
+  "updated_at": "2026-12-17T23:45:29.242232+00:00",
   "query_count": 6,
   "candidate_count": 150,
   "candidates": [
     {
-      "id": "f4a2ac4eb8b9423c4a1a",
-      "title": "‘Lũy hoa - Sống mãi với Thủ đô’: Tái hiện khí phách Hà Nội qua những trang sử hào hùng - thanglong.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1BwMWJhU1VnX09VQ3NEbTl3T09KOERmS3VKTWtPbVZVamlrWXNLYWpleFR5ZjBoaHV1amVwSEtjLTdPZ1pFSVNQR0xPOG1mb1M2dzFSdV83SjNMS0VMNUFyZWZpLUhTRDM5Q0U3M1pSMER1WmhMbWNzUnFLNXg4UUNKSE5JX3l1T0lxMVZKZ003dHZyRGlrVVlWaUZEQ2tJTEtOQWJENEtWODh2Mllad0ZoaGxsU3I1aDVPUk1yQXFvZ1Zzb29HV2FoYktJWmc?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1BwMWJhU1VnX09VQ3NEbTl3T09KOERmS3VKTWtPbVZVamlrWXNLYWpleFR5ZjBoaHV1amVwSEtjLTdPZ1pFSVNQR0xPOG1mb1M2dzFSdV83SjNMS0VMNUFyZWZpLUhTRDM5Q0U3M1pSMER1WmhMbWNzUnFLNXg4UUNKSE5JX3l1T0lxMVZKZ003dHZyRGlrVVlWaUZEQ2tJTEtOQWJENEtWODh2Mllad0ZoaGxsU3I1aDVPUk1yQXFvZ1Zzb29HV2FoYktJWmc?oc=5",
-      "publisher": "thanglong.chinhphu.vn",
-      "source_name": "thanglong.chinhphu.vn",
-      "published_at": "2026-12-17T16:59:00+00:00",
-      "description": "‘Lũy hoa - Sống mãi với Thủ đô’: Tái hiện khí phách Hà Nội qua những trang sử hào hùng &nbsp;&nbsp; thanglong.chinhphu.vn",
+      "id": "9d362696d347d9251683",
+      "title": "Những góc cũ Hà Nội ở triển lãm “Ô/PHƯờNG” - Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOanhMc3FILUNJenVYblhJWjlKRi1LWTRsT1pyTklsODE4dXgyUTBkTzlKcENTelRkUm5OaVlhQ29uOW1tUmtjTDFtVmpoUTRIRlpxNFJMN053ZXQydzllaDI4S19XQXA0NmJIWkZRTzE0N0ZZZ0RPelhCNkdiNmxQaw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOanhMc3FILUNJenVYblhJWjlKRi1LWTRsT1pyTklsODE4dXgyUTBkTzlKcENTelRkUm5OaVlhQ29uOW1tUmtjTDFtVmpoUTRIRlpxNFJMN053ZXQydzllaDI4S19XQXA0NmJIWkZRTzE0N0ZZZ0RPelhCNkdiNmxQaw?oc=5",
+      "publisher": "Báo Nhân Dân điện tử",
+      "source_name": "Báo Nhân Dân điện tử",
+      "published_at": "2026-12-17T17:06:55+00:00",
+      "description": "Những góc cũ Hà Nội ở triển lãm “Ô/PHƯờNG” &nbsp;&nbsp; Báo Nhân Dân điện tử",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759443+00:00"
-    },
-    {
-      "id": "568d88a01ce639b0e667",
-      "title": "Đặc sắc chương trình nghệ thuật “Lũy hoa” - Sống mãi với Thủ đô - Báo và Phát thanh Truyền hình Hà Nội",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVllSElrSWI2SjhGTmNPa3hxX2VXelJHTXNBcWNlR0lmWVZ4Z0FrUks5OHUtU1lWeTFSY2o2YnRKU3ZqUGNuaVFvOWxfdEtrN3o2V0dxWHFwZzR0X0JwWEpmVkhHb2F4dmdYcWs2WXVoMTJJd215Z2ZtV0drTTVoelhSMnY5d0hsZEgzbE81TDM2d2cyYk1Cb3JHUGhxdmU0emNkVS1qbzY?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVllSElrSWI2SjhGTmNPa3hxX2VXelJHTXNBcWNlR0lmWVZ4Z0FrUks5OHUtU1lWeTFSY2o2YnRKU3ZqUGNuaVFvOWxfdEtrN3o2V0dxWHFwZzR0X0JwWEpmVkhHb2F4dmdYcWs2WXVoMTJJd215Z2ZtV0drTTVoelhSMnY5d0hsZEgzbE81TDM2d2cyYk1Cb3JHUGhxdmU0emNkVS1qbzY?oc=5",
-      "publisher": "Báo và Phát thanh Truyền hình Hà Nội",
-      "source_name": "Báo và Phát thanh Truyền hình Hà Nội",
-      "published_at": "2026-12-17T16:25:00+00:00",
-      "description": "Đặc sắc chương trình nghệ thuật “Lũy hoa” - Sống mãi với Thủ đô &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759813+00:00"
-    },
-    {
-      "id": "724a1c8e5099c8c673b0",
-      "title": "Chương trình chính luận - nghệ thuật “Lũy hoa”: Sáng mãi tinh thần “Quyết tử để Tổ quốc quyết sinh” - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEMtU294aWRUWjhCckpqblEyejgtUzJ3N19aYXI1UF9FeTZKLVNacjV2aklad1E0cUpzRXlzSkNyZlRqRjQ2b3JWeUhoUGo1VXo1aUppVWgwRkpfZFpFSnJfdTc5d3ZRWlYzOEhDSENnSjdzY1VWYWtwY2t3LXRrOVFqangxZmpDeF93TWxsMlpRRWdlQ1NiNGFNTGFjS1JYcHl6Y3RYQU40LVpCNWQybnBPd2k0Ykxpcm83WEVpZ1huSjA?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEMtU294aWRUWjhCckpqblEyejgtUzJ3N19aYXI1UF9FeTZKLVNacjV2aklad1E0cUpzRXlzSkNyZlRqRjQ2b3JWeUhoUGo1VXo1aUppVWgwRkpfZFpFSnJfdTc5d3ZRWlYzOEhDSENnSjdzY1VWYWtwY2t3LXRrOVFqangxZmpDeF93TWxsMlpRRWdlQ1NiNGFNTGFjS1JYcHl6Y3RYQU40LVpCNWQybnBPd2k0Ykxpcm83WEVpZ1huSjA?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-17T16:10:01+00:00",
-      "description": "Chương trình chính luận - nghệ thuật “Lũy hoa”: Sáng mãi tinh thần “Quyết tử để Tổ quốc quyết sinh” &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758071+00:00"
-    },
-    {
-      "id": "9af6d5c2d2484a07daa1",
-      "title": "Hà Nội thắp nến tri ân, không tổ chức bắn pháo hoa dịp 19/12 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjlCWU5wZ2RTX05RODVhNS1GV00yT1V1dC1fNEdDaFBlVFA2b0VVZTR4QkpoVzZZY2JCX1pLWVdiN2YwR0FCc21oRDNNVW5XNGVhbHp6Zm0xekFyNmZ1R0Y3UE9wV1A1eW9hUTFERkFaMW8wTHUwRExfMVVEaElwQ0xxTEZ4d2VTdWc?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjlCWU5wZ2RTX05RODVhNS1GV00yT1V1dC1fNEdDaFBlVFA2b0VVZTR4QkpoVzZZY2JCX1pLWVdiN2YwR0FCc21oRDNNVW5XNGVhbHp6Zm0xekFyNmZ1R0Y3UE9wV1A1eW9hUTFERkFaMW8wTHUwRExfMVVEaElwQ0xxTEZ4d2VTdWc?oc=5",
-      "publisher": "Vietnam.vn",
-      "source_name": "Vietnam.vn",
-      "published_at": "2026-12-17T16:05:59+00:00",
-      "description": "Hà Nội thắp nến tri ân, không tổ chức bắn pháo hoa dịp 19/12 &nbsp;&nbsp; Vietnam.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759955+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024263+00:00"
     },
     {
       "id": "6e5fd2f4547c38d38fdf",
@@ -66,7 +27,7 @@
       "description": "80 năm Toàn quốc kháng chiến: Hà Nội đổi mới cách tiếp cận di sản báo chí cách mạng &nbsp;&nbsp; chinhsachcuocsong.vnanet.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757359+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084187+00:00"
     },
     {
       "id": "84a63a3a98e348c3423c",
@@ -79,46 +40,7 @@
       "description": "Cổng Thông tin điện tử Bộ VHTTDL dành tặng 100 vé tham dự Lễ hội đếm ngược chào năm mới tại Hà Nội &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850074+00:00"
-    },
-    {
-      "id": "af006999883fa3c53744",
-      "title": "Á hậu Khánh Linh ấn tượng với chương trình \"Lũy hoa\" tại Cột cờ Hà Nội - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWd3d1NMcGlBR0o3QVA3RlFSbFZOSGltN2Rhd3ZfalVCN2RfdnRqdDhDYUZ0c0tXRlZNZnNHaGdkVWdfZVRhUmJVcXc1eVNwVUdFR3BzQ0Y5b2ZQcVVFdHh2bnB6andMaUFFdDVHZHlHRXMtejZId1VYYWhZLWRyVDJaZjd6ZG1vYmRLVmtSN01neUJoS2Rpdldqc0YzcE5rbjVB?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWd3d1NMcGlBR0o3QVA3RlFSbFZOSGltN2Rhd3ZfalVCN2RfdnRqdDhDYUZ0c0tXRlZNZnNHaGdkVWdfZVRhUmJVcXc1eVNwVUdFR3BzQ0Y5b2ZQcVVFdHh2bnB6andMaUFFdDVHZHlHRXMtejZId1VYYWhZLWRyVDJaZjd6ZG1vYmRLVmtSN01neUJoS2Rpdldqc0YzcE5rbjVB?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-17T14:27:00+00:00",
-      "description": "Á hậu Khánh Linh ấn tượng với chương trình \"Lũy hoa\" tại Cột cờ Hà Nội &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759294+00:00"
-    },
-    {
-      "id": "9f1e85b18ad6b246a121",
-      "title": "80 năm Ngày Toàn quốc kháng chiến - Ý nghĩa lịch sử và bài học về tinh thần tự lực, tự cường. - Trang TTĐT Xã Gia Lâm",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMjhEUXhCWlFWS3Z5emxOaEgxdS1lRkZ6eXV4ZE96MWJpZ19Ud3FGcjdQNWJfZFBoLXREVUc4b1FBX1Z5dG9GcXQwRkF2Q1FZTF92QjBWRndXUzBjLU01dHBLNE91elNBY3gzaGowVUk1T1pGZGhONnMxQURCMERSN09ibVFRS3ExY0xNUzdyakt3MTF1bFNLeXRBazMyNkRWYjRGTmhYMkc0aTkzbXp3SWQ0R2xWLTVlaDNMMndnTlNmZ1cwekVvcENyZjk2UDJxcDJEMEtBTWhndGM5TE9fUU9aY3p1YjlDUVZHNzF3?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMjhEUXhCWlFWS3Z5emxOaEgxdS1lRkZ6eXV4ZE96MWJpZ19Ud3FGcjdQNWJfZFBoLXREVUc4b1FBX1Z5dG9GcXQwRkF2Q1FZTF92QjBWRndXUzBjLU01dHBLNE91elNBY3gzaGowVUk1T1pGZGhONnMxQURCMERSN09ibVFRS3ExY0xNUzdyakt3MTF1bFNLeXRBazMyNkRWYjRGTmhYMkc0aTkzbXp3SWQ0R2xWLTVlaDNMMndnTlNmZ1cwekVvcENyZjk2UDJxcDJEMEtBTWhndGM5TE9fUU9aY3p1YjlDUVZHNzF3?oc=5",
-      "publisher": "Trang TTĐT Xã Gia Lâm",
-      "source_name": "Trang TTĐT Xã Gia Lâm",
-      "published_at": "2026-12-17T14:10:00+00:00",
-      "description": "80 năm Ngày Toàn quốc kháng chiến - Ý nghĩa lịch sử và bài học về tinh thần tự lực, tự cường. &nbsp;&nbsp; Trang TTĐT Xã Gia Lâm",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759137+00:00"
-    },
-    {
-      "id": "21433cc40877f7d3b6b2",
-      "title": "Đối thoại mới cùng di sản lịch sử và sáng tạo đương đại - Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaC1oSW52bDJkMEdEOHBYOWhPUWhEMXFyUlBDaUNqTXA5R3BzRzFkOEtWUEY1Q3BZWWNLVDFqdkRVWHdPN0l4NzRoUUVGc0FvbmZFdGxDOXg0Vnhyb0l1WHFoSWp6eGJJSGY2Wmc3bmh2a0lURHFZVnI2Nzl2aFFSNWpLZTV3NVV0V0tQbHVKVFpKemhESVE?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaC1oSW52bDJkMEdEOHBYOWhPUWhEMXFyUlBDaUNqTXA5R3BzRzFkOEtWUEY1Q3BZWWNLVDFqdkRVWHdPN0l4NzRoUUVGc0FvbmZFdGxDOXg0Vnhyb0l1WHFoSWp6eGJJSGY2Wmc3bmh2a0lURHFZVnI2Nzl2aFFSNWpLZTV3NVV0V0tQbHVKVFpKemhESVE?oc=5",
-      "publisher": "Báo Nhân Dân điện tử",
-      "source_name": "Báo Nhân Dân điện tử",
-      "published_at": "2026-12-17T13:37:33+00:00",
-      "description": "Đối thoại mới cùng di sản lịch sử và sáng tạo đương đại &nbsp;&nbsp; Báo Nhân Dân điện tử",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757631+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479333+00:00"
     },
     {
       "id": "b08f39e2ada22e97fd3d",
@@ -131,72 +53,7 @@
       "description": "Mẹ và con gái liệt sĩ xúc động xem “Lũy hoa” dưới chân Cột cờ Hà Nội &nbsp;&nbsp; Báo Hànộimới",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759102+00:00"
-    },
-    {
-      "id": "c088ef9d1606e8edc0ed",
-      "title": "Chương trình chính luận - nghệ thuật đặc biệt “Lũy hoa - Sống mãi với Thủ đô” - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1ZnV2lwY3J3S1NqWHFaZzZVZ2l4LUFibm11MlE5U0Y4NEd0dnctQm5NMzJGWHNwUXdaQkd6Y2pDVGttMmw0MUtuOWZ1aFZIeklEWG9aSDN4YnhTYW5aN2FvTktrTW1XZm1aRlNadHU2NkVhakpRWTAxdEFGb0NPSmdLX0MzbzRvaEY1TlNWMHdSMS1HRG9LWnlCRWpXYUZiWm5JSEVodw?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1ZnV2lwY3J3S1NqWHFaZzZVZ2l4LUFibm11MlE5U0Y4NEd0dnctQm5NMzJGWHNwUXdaQkd6Y2pDVGttMmw0MUtuOWZ1aFZIeklEWG9aSDN4YnhTYW5aN2FvTktrTW1XZm1aRlNadHU2NkVhakpRWTAxdEFGb0NPSmdLX0MzbzRvaEY1TlNWMHdSMS1HRG9LWnlCRWpXYUZiWm5JSEVodw?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-17T13:00:01+00:00",
-      "description": "Chương trình chính luận - nghệ thuật đặc biệt “Lũy hoa - Sống mãi với Thủ đô” &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759735+00:00"
-    },
-    {
-      "id": "231e26afb7c656a7331f",
-      "title": "Hà Nội - Bản hùng ca mùa đông năm 1946 - Báo Đại biểu Nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUYzZnkyWVVIZ2VNUWpqQUxmSjRPaUpNOU5aWmhsNG9CeDVBN2gtUE9vbHNkNm1DTGxiYnZaa1JhN0JKQnRmbVhFU0RUOGVLMDRzNmdLbTZJNmhnTTB5cGwtQWk3cGY5aG5OeWRxRWItUGFraHRjaDNFRlN5Y1dnMHJB?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUYzZnkyWVVIZ2VNUWpqQUxmSjRPaUpNOU5aWmhsNG9CeDVBN2gtUE9vbHNkNm1DTGxiYnZaa1JhN0JKQnRmbVhFU0RUOGVLMDRzNmdLbTZJNmhnTTB5cGwtQWk3cGY5aG5OeWRxRWItUGFraHRjaDNFRlN5Y1dnMHJB?oc=5",
-      "publisher": "Báo Đại biểu Nhân dân",
-      "source_name": "Báo Đại biểu Nhân dân",
-      "published_at": "2026-12-17T12:37:01+00:00",
-      "description": "Hà Nội - Bản hùng ca mùa đông năm 1946 &nbsp;&nbsp; Báo Đại biểu Nhân dân",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759499+00:00"
-    },
-    {
-      "id": "54d458bffac1fe5dd927",
-      "title": "Hà Nội tri ân người có công nhân 80 năm Ngày Toàn quốc kháng chiến - Báo Đại Đoàn Kết",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlFOVWw1Nl9RUllYT3Rva1BmV0pjcTFCUTNSUUYySnh4Q1QzMU1HSl9PYmVYdWZsNlowQ0pXU3pWYlpLNXNobWpRbFRfeG9KdFhnNEJ4VWNfT1pWZ2xqLXNPM2ZZaHZ6S3RJSl9OVVo4eXk2aDVObVg0NERGQWFwUjdpZlB6aG1hbUxyZ1hjNXZQeEdueXAtcA?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlFOVWw1Nl9RUllYT3Rva1BmV0pjcTFCUTNSUUYySnh4Q1QzMU1HSl9PYmVYdWZsNlowQ0pXU3pWYlpLNXNobWpRbFRfeG9KdFhnNEJ4VWNfT1pWZ2xqLXNPM2ZZaHZ6S3RJSl9OVVo4eXk2aDVObVg0NERGQWFwUjdpZlB6aG1hbUxyZ1hjNXZQeEdueXAtcA?oc=5",
-      "publisher": "Báo Đại Đoàn Kết",
-      "source_name": "Báo Đại Đoàn Kết",
-      "published_at": "2026-12-17T11:42:52+00:00",
-      "description": "Hà Nội tri ân người có công nhân 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; Báo Đại Đoàn Kết",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759385+00:00"
-    },
-    {
-      "id": "5dbd5ae700c827dc1ca1",
-      "title": "Trường Đại học Đông Đô ký kết hợp tác với Hanoi Tourism và Skyone - Thuonghieucongluan.com.vn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVFVczZoejA2cVd0WEo4dDhvcE95ZF83VVV0TEVOMXdWMXF3a1pCaWFneWtsaW03WE9SZ0hxaXhsdGYzclo3SDRicHZiLTk4bklKN1FBYzlkT0xzendoWlc3aHlPbThhNzBNZzRHa290S3hiYkI1MWxMWTVWc0Y1RFB0MnQ5b09mWmZQcUtLY19hRy0yZVhRbE1mVTFDWlJFSlo0UDZyX1B3UWZpcTV5UkZR?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVFVczZoejA2cVd0WEo4dDhvcE95ZF83VVV0TEVOMXdWMXF3a1pCaWFneWtsaW03WE9SZ0hxaXhsdGYzclo3SDRicHZiLTk4bklKN1FBYzlkT0xzendoWlc3aHlPbThhNzBNZzRHa290S3hiYkI1MWxMWTVWc0Y1RFB0MnQ5b09mWmZQcUtLY19hRy0yZVhRbE1mVTFDWlJFSlo0UDZyX1B3UWZpcTV5UkZR?oc=5",
-      "publisher": "Thuonghieucongluan.com.vn",
-      "source_name": "Thuonghieucongluan.com.vn",
-      "published_at": "2026-12-17T11:23:09+00:00",
-      "description": "Trường Đại học Đông Đô ký kết hợp tác với Hanoi Tourism và Skyone &nbsp;&nbsp; Thuonghieucongluan.com.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758890+00:00"
-    },
-    {
-      "id": "f0cb6dfa66daf3d12393",
-      "title": "Hà Nội lan tỏa đạo lý ‘Uống nước nhớ nguồn’, phát huy sức mạnh truyền thống cách mạng - thanglong.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRHh2YVRVblgtaG53LUtsN2ZYVDV2MHBJQktSNGV1dXVmZUFQTzd5U0xkNXlTV1ZKbmJFeDJPcXdqcml4Vk5PWWR0c0xkTFUxMEE4bUNPU3poX0hUTTk1c0lLc2djUUpVa2tfamlkVEh1bFNGbTQ2YndNbHdLTVlnY0ViaFBaeExjaW5OVExsMWp3WGJScWxTY2U1bGNMMlBZbll3UkVNQThBR0JscVRXTlhRRVFwUnlVSlhJSHFPOHQ3d0xMTU1GWWtXaTVXN1Q2?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRHh2YVRVblgtaG53LUtsN2ZYVDV2MHBJQktSNGV1dXVmZUFQTzd5U0xkNXlTV1ZKbmJFeDJPcXdqcml4Vk5PWWR0c0xkTFUxMEE4bUNPU3poX0hUTTk1c0lLc2djUUpVa2tfamlkVEh1bFNGbTQ2YndNbHdLTVlnY0ViaFBaeExjaW5OVExsMWp3WGJScWxTY2U1bGNMMlBZbll3UkVNQThBR0JscVRXTlhRRVFwUnlVSlhJSHFPOHQ3d0xMTU1GWWtXaTVXN1Q2?oc=5",
-      "publisher": "thanglong.chinhphu.vn",
-      "source_name": "thanglong.chinhphu.vn",
-      "published_at": "2026-12-17T11:10:00+00:00",
-      "description": "Hà Nội lan tỏa đạo lý ‘Uống nước nhớ nguồn’, phát huy sức mạnh truyền thống cách mạng &nbsp;&nbsp; thanglong.chinhphu.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759355+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084891+00:00"
     },
     {
       "id": "55edeb85c626c306cd7a",
@@ -209,7 +66,7 @@
       "description": "Công an Hà Nội ra quân bảo đảm an ninh, trật tự dịp Tết Đinh Mùi và lễ hội đầu xuân 2027 &nbsp;&nbsp; thanglong.chinhphu.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186174+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084548+00:00"
     },
     {
       "id": "2d0050dd514bc5a03365",
@@ -222,33 +79,7 @@
       "description": "Saigon Co.op kết hợp workshop trải nghiệm giáng sinh và khuyến mãi mùa lễ hội &nbsp;&nbsp; VOV.VN",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:14.524372+00:00"
-    },
-    {
-      "id": "161670e2ecad89a139f8",
-      "title": "Phường Hồng Hà (TP Hà Nội): Phát huy truyền thống cách mạng của quê hương Tứ Tổng - Báo Quân đội nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHZaMnphQlM4Yy1ETzhyeUNlXzBPcDBxLU5mYTZZNlR3MWRyb2phVmZqX0tKZlZqWTJpQzdpck5jMElTNUt6R0V3MXI4U2xfNEJHMmN0d3ktVW5IVkN4eDAwWDZnVW1QbmNfejF4RXJseXdqTi0yZnF0aUxnUU9BUllsZEI1aEdXb01JRWVoaGdOVlFVWkozaDlzYlVJcFNiMDRIMlJ0bnVlVFhzTTE3N0NiVGRUV1hZM2RxSWQzem0?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHZaMnphQlM4Yy1ETzhyeUNlXzBPcDBxLU5mYTZZNlR3MWRyb2phVmZqX0tKZlZqWTJpQzdpck5jMElTNUt6R0V3MXI4U2xfNEJHMmN0d3ktVW5IVkN4eDAwWDZnVW1QbmNfejF4RXJseXdqTi0yZnF0aUxnUU9BUllsZEI1aEdXb01JRWVoaGdOVlFVWkozaDlzYlVJcFNiMDRIMlJ0bnVlVFhzTTE3N0NiVGRUV1hZM2RxSWQzem0?oc=5",
-      "publisher": "Báo Quân đội nhân dân",
-      "source_name": "Báo Quân đội nhân dân",
-      "published_at": "2026-12-17T08:31:00+00:00",
-      "description": "Phường Hồng Hà (TP Hà Nội): Phát huy truyền thống cách mạng của quê hương Tứ Tổng &nbsp;&nbsp; Báo Quân đội nhân dân",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759073+00:00"
-    },
-    {
-      "id": "8ab04f3d72cde47eed38",
-      "title": "Hà Nội: Khánh thành Nhà trưng bày về Chủ tịch Hồ Chí Minh tại chùa Trầm - bvhttdl.gov.vn",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWg0aTVzNERkMmFwUEJMdmVBSDJLY2pNQWJCeFdNYUt1dkZCbkZWVndFX3Vwd2FBRkNaZlVmaFlPZ1pNWnM0N094NEpndDJrWHVIaVNmZ3VfWVNVZEFweUp2T29EV2tWdjlIQXdiT2MxQTB2aV9vUHJQUVBRZjVGMTBwX0dZQl9lSEpwZTJVTEQ4VEpkSnNIVVVxbllrcmlUXzlTTVVzSE84RnhWNDhUVmlxQUpHUQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWg0aTVzNERkMmFwUEJMdmVBSDJLY2pNQWJCeFdNYUt1dkZCbkZWVndFX3Vwd2FBRkNaZlVmaFlPZ1pNWnM0N094NEpndDJrWHVIaVNmZ3VfWVNVZEFweUp2T29EV2tWdjlIQXdiT2MxQTB2aV9vUHJQUVBRZjVGMTBwX0dZQl9lSEpwZTJVTEQ4VEpkSnNIVVVxbllrcmlUXzlTTVVzSE84RnhWNDhUVmlxQUpHUQ?oc=5",
-      "publisher": "bvhttdl.gov.vn",
-      "source_name": "bvhttdl.gov.vn",
-      "published_at": "2026-12-17T08:26:34+00:00",
-      "description": "Hà Nội: Khánh thành Nhà trưng bày về Chủ tịch Hồ Chí Minh tại chùa Trầm &nbsp;&nbsp; bvhttdl.gov.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759165+00:00"
+      "discovered_at": "2026-12-17T23:45:28.241573+00:00"
     },
     {
       "id": "8f0a2e06067d1963bd3d",
@@ -261,7 +92,7 @@
       "description": "Cách Hà Nội chỉ 30 km, Việt Nam và Nhật Bản cùng xây một phòng thí nghiệm để khai thác “kho báu” 700 tỷ USD &nbsp;&nbsp; CafeF",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186079+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084435+00:00"
     },
     {
       "id": "db7f6b367da41bbf1e12",
@@ -274,46 +105,7 @@
       "description": "Công an TP Hà Nội ra quân trấn áp tội phạm dịp Tết Nguyên đán 2027 &nbsp;&nbsp; BÁO SÀI GÒN GIẢI PHÓNG",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186236+00:00"
-    },
-    {
-      "id": "ae15973933472e9d7f81",
-      "title": "Đánh thức giá trị di tích cách mạng trong phát triển du lịch - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNjR4Q3JmMTV0Wm9lb1hLeDNmSTZyMnNRMnVGOHREd1RyWFVPU2FZdU9NR2VMUVVkWVhvSkdaMUp0NV9VRXZNU29UNFpUMnlBaHctNXo5REFyejlCZnB5VENlQi1DMEdoZmVJbzdTMkxNZlZ0US1YQjF4Z285R09sVWlsMzJ4MXJiY3pUOWQ0NmpCMDVmaXRQSg?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNjR4Q3JmMTV0Wm9lb1hLeDNmSTZyMnNRMnVGOHREd1RyWFVPU2FZdU9NR2VMUVVkWVhvSkdaMUp0NV9VRXZNU29UNFpUMnlBaHctNXo5REFyejlCZnB5VENlQi1DMEdoZmVJbzdTMkxNZlZ0US1YQjF4Z285R09sVWlsMzJ4MXJiY3pUOWQ0NmpCMDVmaXRQSg?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-17T08:00:20+00:00",
-      "description": "Đánh thức giá trị di tích cách mạng trong phát triển du lịch &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758714+00:00"
-    },
-    {
-      "id": "cb89a16d225d5904ea41",
-      "title": "Hà Nội: Những di tích lịch sử lưu dấu khí phách Thủ đô mùa Đông năm 1946 - moitruong.net.vn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlBYbXpTYkRpMWtTLUNTMVZKeWowM0xmaWtaaU5SN2k1anFlYzh2TVYtV3YzNk81TzkwLXdjbWVKNy1TVGhFdWNLYmFuVVlIV0h2a1dsZmljbkpTdzJRVGZ1cEVuNzBCRGpGWUMyWGNNZnRPZUVmNGpsMTliVE81REhGZDRmd1NUZlYtV01pbUFaaUFlMndsZmVPU1ZVTGVQbmVRNTQyNjlobHdN?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlBYbXpTYkRpMWtTLUNTMVZKeWowM0xmaWtaaU5SN2k1anFlYzh2TVYtV3YzNk81TzkwLXdjbWVKNy1TVGhFdWNLYmFuVVlIV0h2a1dsZmljbkpTdzJRVGZ1cEVuNzBCRGpGWUMyWGNNZnRPZUVmNGpsMTliVE81REhGZDRmd1NUZlYtV01pbUFaaUFlMndsZmVPU1ZVTGVQbmVRNTQyNjlobHdN?oc=5",
-      "publisher": "moitruong.net.vn",
-      "source_name": "moitruong.net.vn",
-      "published_at": "2026-12-17T07:49:01+00:00",
-      "description": "Hà Nội: Những di tích lịch sử lưu dấu khí phách Thủ đô mùa Đông năm 1946 &nbsp;&nbsp; moitruong.net.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.756905+00:00"
-    },
-    {
-      "id": "9692ada4bfc657a88ebc",
-      "title": "Những “địa chỉ đỏ” ghi dấu lịch sử Ngày Toàn quốc kháng chiến - Báo An Giang Online",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXpsYUhsS3VwTHU1N0FwRVBRUDVaT3cxYTZwSWp0dWpRcjJGMlA2TGdwMWFRMng3d0dGcWlUaFctS2VwNVRndzBNMWhhbkQ2RjQ1cFl3dU5zS3hXaG9DV2s5V3U3bmZiVXl5Vm00VkQwNE1wdHg5ZnRoemQtbGNWdXB4dU1hS3MzdU5ZUGw1b2JQMVg4SHhTMExSSlM0QW8?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXpsYUhsS3VwTHU1N0FwRVBRUDVaT3cxYTZwSWp0dWpRcjJGMlA2TGdwMWFRMng3d0dGcWlUaFctS2VwNVRndzBNMWhhbkQ2RjQ1cFl3dU5zS3hXaG9DV2s5V3U3bmZiVXl5Vm00VkQwNE1wdHg5ZnRoemQtbGNWdXB4dU1hS3MzdU5ZUGw1b2JQMVg4SHhTMExSSlM0QW8?oc=5",
-      "publisher": "Báo An Giang Online",
-      "source_name": "Báo An Giang Online",
-      "published_at": "2026-12-17T07:18:41+00:00",
-      "description": "Những “địa chỉ đỏ” ghi dấu lịch sử Ngày Toàn quốc kháng chiến &nbsp;&nbsp; Báo An Giang Online",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759040+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084648+00:00"
     },
     {
       "id": "eb46ea8a66aa1ffa4946",
@@ -326,20 +118,7 @@
       "description": "VEC sẵn sàng đón làn sóng 'Bắc tiến' của concert quy mô lớn &nbsp;&nbsp; Vietnam.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246808+00:00"
-    },
-    {
-      "id": "56f1925ac97ac5f16230",
-      "title": "80 năm Toàn quốc kháng chiến: Hà Nội tri ân người có công - Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHVsdGc3Tjd2Ym53LTNWMUpfdzRYOTBUMnJLSG52RzdXU0E4Qk5SdDhDMVJIcTE1amJTelJmRGp6dnl3ZUVUeUk5QVJScWdOVWEtbFhOeEIzR0JRZmo4REFTYzg3ZDJWMksydHA2a1pyOWlBbkV3T0paRWtNOFVPR0lyaEwySGFhcm4zTDJNY2lYQ3VxYTlMaWFn?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHVsdGc3Tjd2Ym53LTNWMUpfdzRYOTBUMnJLSG52RzdXU0E4Qk5SdDhDMVJIcTE1amJTelJmRGp6dnl3ZUVUeUk5QVJScWdOVWEtbFhOeEIzR0JRZmo4REFTYzg3ZDJWMksydHA2a1pyOWlBbkV3T0paRWtNOFVPR0lyaEwySGFhcm4zTDJNY2lYQ3VxYTlMaWFn?oc=5",
-      "publisher": "Báo Tin tức và Dân tộc - TTXVN",
-      "source_name": "Báo Tin tức và Dân tộc - TTXVN",
-      "published_at": "2026-12-17T06:01:26+00:00",
-      "description": "80 năm Toàn quốc kháng chiến: Hà Nội tri ân người có công &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759919+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921317+00:00"
     },
     {
       "id": "aa9d18c8ceab8af283e1",
@@ -352,7 +131,20 @@
       "description": "Lẩu bò nhúng táo 250.000 đồng ở Hà Nội khiến hàng trăm người ngồi chờ, khách nhận xét “không ngon nhưng marketing đỉnh” &nbsp;&nbsp; CafeF",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186384+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084857+00:00"
+    },
+    {
+      "id": "5a8398295ec7a5c4006f",
+      "title": "Lễ hội Cà phê Buôn Ma Thuột 2027: Lan tỏa khát vọng 'Thủ phủ Cà phê Robusta thế giới' - nguoixaydung.com.vn",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY3d4MUUyWlIycDVTcDhHT1JhbWZMOEVZUTR1RGFIOUZBZm1YVGpldWZrUDFLTTZveG1OSFBMX0tobXR5a2RLOUFWMzVweUFLbjBCOEJudDN3ckRWUGlJSUI1RzNVaWU4NUd6MklCVlZrSDg5eEMyX1FqZENHZlJkZmRXQUxMcjJBZGhZZzY1S2xZLU1BYUZkT19YYkZ4S3JYemd1Qm9yRHFCMUZFaThyZjkxQUZUTm9NQllQN0VPWnJoaTdFS25J?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY3d4MUUyWlIycDVTcDhHT1JhbWZMOEVZUTR1RGFIOUZBZm1YVGpldWZrUDFLTTZveG1OSFBMX0tobXR5a2RLOUFWMzVweUFLbjBCOEJudDN3ckRWUGlJSUI1RzNVaWU4NUd6MklCVlZrSDg5eEMyX1FqZENHZlJkZmRXQUxMcjJBZGhZZzY1S2xZLU1BYUZkT19YYkZ4S3JYemd1Qm9yRHFCMUZFaThyZjkxQUZUTm9NQllQN0VPWnJoaTdFS25J?oc=5",
+      "publisher": "nguoixaydung.com.vn",
+      "source_name": "nguoixaydung.com.vn",
+      "published_at": "2026-12-17T03:34:00+00:00",
+      "description": "Lễ hội Cà phê Buôn Ma Thuột 2027: Lan tỏa khát vọng 'Thủ phủ Cà phê Robusta thế giới' &nbsp;&nbsp; nguoixaydung.com.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479786+00:00"
     },
     {
       "id": "09f783898cd026e65a0f",
@@ -365,7 +157,7 @@
       "description": "Giữ chuẩn mực nghề nghiệp thời AI để đưa âm nhạc đến với công chúng &nbsp;&nbsp; VOV.VN",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.851100+00:00"
+      "discovered_at": "2026-12-17T23:45:25.480072+00:00"
     },
     {
       "id": "85e04d81c6569c47f7e5",
@@ -378,7 +170,7 @@
       "description": "Sở hữu hạ tầng đồng bộ, VEC sẵn sàng đón làn sóng “Bắc tiến” của các concert quy mô lớn &nbsp;&nbsp; Nhaquanly",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246130+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920885+00:00"
     },
     {
       "id": "8149f3bc2b35c41e710d",
@@ -391,20 +183,7 @@
       "description": "Vì sao VEC được lựa chọn cho các concert quy mô lớn? &nbsp;&nbsp; VnExpress",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245843+00:00"
-    },
-    {
-      "id": "2235f138d5a44ec31449",
-      "title": "Sân khấu tái hiện khí phách Hà Nội trong mùa đông lịch sử năm 1946 - Báo Công Lý",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc29mS0NOdXBMQkQ2dmRZZEt6WE11Y085NC0yWktscGlNYVRVblpabUlUVDB6T2JORGVSTE5HTVdSZXFWUFduWmZtZG9DQi1Fa1lSMFRWQjhhT05kSUxPZjJjNGVoOE9fdVlOQ3hudW5KVmp1dlpRNDlhb05SSHlFdTJQZTF4NWtuRDVuYmRsa0ZLb2RicmRZSEkwU0I?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc29mS0NOdXBMQkQ2dmRZZEt6WE11Y085NC0yWktscGlNYVRVblpabUlUVDB6T2JORGVSTE5HTVdSZXFWUFduWmZtZG9DQi1Fa1lSMFRWQjhhT05kSUxPZjJjNGVoOE9fdVlOQ3hudW5KVmp1dlpRNDlhb05SSHlFdTJQZTF4NWtuRDVuYmRsa0ZLb2RicmRZSEkwU0I?oc=5",
-      "publisher": "Báo Công Lý",
-      "source_name": "Báo Công Lý",
-      "published_at": "2026-12-17T00:34:01+00:00",
-      "description": "Sân khấu tái hiện khí phách Hà Nội trong mùa đông lịch sử năm 1946 &nbsp;&nbsp; Báo Công Lý",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758326+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920372+00:00"
     },
     {
       "id": "160cb089bae47d71fd0c",
@@ -417,7 +196,7 @@
       "description": "Khai mạc Lễ hội Văn hóa Thế giới tại Hà Nội 2026 &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850643+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479742+00:00"
     },
     {
       "id": "9d7bfb76464997eb5679",
@@ -430,7 +209,7 @@
       "description": "Lễ hội Thành Tuyên - Lễ hội Trung thu lớn nhất Việt Nam &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.851431+00:00"
+      "discovered_at": "2026-12-17T23:45:25.480237+00:00"
     },
     {
       "id": "1445c2c492650fc37964",
@@ -443,7 +222,7 @@
       "description": "Hà Nội cuối tuần sôi động với concert và fanmeeting &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246158+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920906+00:00"
     },
     {
       "id": "4c4e3eb146cef51ec821",
@@ -456,7 +235,7 @@
       "description": "Liên hoan phim Quốc tế Hà Nội lần thứ VIII phát vé xem phim miễn phí &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246581+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921216+00:00"
     },
     {
       "id": "b30e45242366087489b5",
@@ -469,7 +248,20 @@
       "description": "V Concert 2026: Đại tiệc âm nhạc lan tỏa sức sống phương Nam &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246642+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921277+00:00"
+    },
+    {
+      "id": "33f4c95ca74d9c6a7122",
+      "title": "V Concert 2026 sẽ diễn ra tại Vũng Tàu, TP. Hồ Chí Minh vào ngày 20/12 - VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OSWFKNjRTWXViTF82clVMbTU5cmR3OHJ0T1Rkcm5GVTJCWDhIeUZoQktBbVN4b0ZMMUItelZuYnc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OSWFKNjRTWXViTF82clVMbTU5cmR3OHJ0T1Rkcm5GVTJCWDhIeUZoQktBbVN4b0ZMMUItelZuYnc?oc=5",
+      "publisher": "VTVgo",
+      "source_name": "VTVgo",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "description": "V Concert 2026 sẽ diễn ra tại Vũng Tàu, TP. Hồ Chí Minh vào ngày 20/12 &nbsp;&nbsp; VTVgo",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921297+00:00"
     },
     {
       "id": "57769e31732fb3c1806f",
@@ -482,7 +274,7 @@
       "description": "V-Beyond Concert: Đại nhạc hội đầu tiên của V-Pop tại Mỹ &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246950+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921605+00:00"
     },
     {
       "id": "744eca8b331eb99fa138",
@@ -495,7 +287,7 @@
       "description": "Làn Sóng Xanh 2026 thêm giải \"Chương trình của năm\" &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246975+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921623+00:00"
     },
     {
       "id": "2157387f8adf9a1aaee0",
@@ -508,7 +300,7 @@
       "description": "Fanmeeting \"Tiệc thành thân\" của Vương Bình tại Hà Nội &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247137+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921673+00:00"
     },
     {
       "id": "4553335b8176fad14428",
@@ -521,7 +313,7 @@
       "description": "Doanh thu phòng vé Việt dịp cuối tuần &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247189+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921690+00:00"
     },
     {
       "id": "75ce5d02c7cc0be97fcb",
@@ -534,7 +326,7 @@
       "description": "Tăng Phúc hội ngộ cùng PIFAM tại \"Vũ Trụ Fandom\" &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247297+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921766+00:00"
     },
     {
       "id": "aedd5e9ffbbc121f4a47",
@@ -547,20 +339,7 @@
       "description": "Hoàng Bách cùng gia đình ra mắt MV về tình yêu đất nước &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247404+00:00"
-    },
-    {
-      "id": "5889e532ce6a6c5686f4",
-      "title": "Phát huy giá trị Lời kêu gọi Toàn quốc kháng chiến trong thời đại mới - Báo Quảng Ninh",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHJaRHdDQzhYc3dlR0V3S3Exbm5ZeVo2MVJ4OWh3aVVmam1XRHpFbUN4MkUyaDRsMnptUGRQUTBGRXZpNmJ2MWVlODFqWjFRN2lQd3pKVVpRdE9ZUkk1ZVdUc0lXU2FHbWdfWHp1a3VyWmhqNHQyX1BNN3RnRVpkYmxpYUx3VnVYVFZRNEk2WjlVN0JUcm9zaF9kUHhybWtWc3R6NVRIM00tcGlXdU9j?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHJaRHdDQzhYc3dlR0V3S3Exbm5ZeVo2MVJ4OWh3aVVmam1XRHpFbUN4MkUyaDRsMnptUGRQUTBGRXZpNmJ2MWVlODFqWjFRN2lQd3pKVVpRdE9ZUkk1ZVdUc0lXU2FHbWdfWHp1a3VyWmhqNHQyX1BNN3RnRVpkYmxpYUx3VnVYVFZRNEk2WjlVN0JUcm9zaF9kUHhybWtWc3R6NVRIM00tcGlXdU9j?oc=5",
-      "publisher": "Báo Quảng Ninh",
-      "source_name": "Báo Quảng Ninh",
-      "published_at": "2026-12-16T15:58:07+00:00",
-      "description": "Phát huy giá trị Lời kêu gọi Toàn quốc kháng chiến trong thời đại mới &nbsp;&nbsp; Báo Quảng Ninh",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757854+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921826+00:00"
     },
     {
       "id": "bb7a051f6dadff195d57",
@@ -573,20 +352,7 @@
       "description": "Đẩy mạnh hợp tác quốc tế, lan tỏa giá trị văn hóa Việt Nam ra thế giới &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.849909+00:00"
-    },
-    {
-      "id": "505eb8a7e7472752bf2f",
-      "title": "Hà Nội \"đánh thức\" giá trị chuỗi di tích gắn với Lời kêu gọi Toàn quốc kháng chiến - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDhWWWY2c09qYXExcHA5ZHVucFlGWDQtWm1jUnNiYUF1UGVmUmQzNVJQdUZZY1FpdjJIS0wzeUYwZHBKbUpqbUU5WVQyV1dsNmItLXBDdk9jZUhrUUR4UklQNjY4czJSNUpveWgzSE9lOXpmQ3dQN3JfU2ZuekRYS2dEcUY1VDJsb29RU0ROQkM2d3NoR3laQnJQcnctUWtMSmJHVW9n?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDhWWWY2c09qYXExcHA5ZHVucFlGWDQtWm1jUnNiYUF1UGVmUmQzNVJQdUZZY1FpdjJIS0wzeUYwZHBKbUpqbUU5WVQyV1dsNmItLXBDdk9jZUhrUUR4UklQNjY4czJSNUpveWgzSE9lOXpmQ3dQN3JfU2ZuekRYS2dEcUY1VDJsb29RU0ROQkM2d3NoR3laQnJQcnctUWtMSmJHVW9n?oc=5",
-      "publisher": "Vietnam.vn",
-      "source_name": "Vietnam.vn",
-      "published_at": "2026-12-16T14:23:44+00:00",
-      "description": "Hà Nội \"đánh thức\" giá trị chuỗi di tích gắn với Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; Vietnam.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759652+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479157+00:00"
     },
     {
       "id": "5e4c5ffa09bf89bf0b40",
@@ -599,20 +365,7 @@
       "description": "Những miền ký ức Hà Nội qua góc nhìn mỹ thuật đương đại &nbsp;&nbsp; Báo Nhân Dân điện tử",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325407+00:00"
-    },
-    {
-      "id": "53258a225fb6658c0254",
-      "title": "\"Người Hà Nội\" - 80 năm một khúc tráng ca - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FeHRKLVdEUWxLN3VSMy12bk45am9ZYVJLb2tkbV9vWHFHVWREMnNlYm0xYnNSckRsdkxKTVZHaU13dGRaZDJ2NWZvall4YnRkLWFGZDN5MUhteXJ1b25kYTlxd1JXY2wwQ2ZZWTFsdW16QUFnWTZ3dzF3?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FeHRKLVdEUWxLN3VSMy12bk45am9ZYVJLb2tkbV9vWHFHVWREMnNlYm0xYnNSckRsdkxKTVZHaU13dGRaZDJ2NWZvall4YnRkLWFGZDN5MUhteXJ1b25kYTlxd1JXY2wwQ2ZZWTFsdW16QUFnWTZ3dzF3?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-16T13:32:00+00:00",
-      "description": "\"Người Hà Nội\" - 80 năm một khúc tráng ca &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757692+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024812+00:00"
     },
     {
       "id": "543b9374ee29a0f48daf",
@@ -625,20 +378,7 @@
       "description": "Đón 5 concert trong 6 tuần, VEC thành ‘bến đỗ’ của những sự kiện ‘Bắc tiến’ &nbsp;&nbsp; Vietnam.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246837+00:00"
-    },
-    {
-      "id": "c0b075052b219fe2f4d9",
-      "title": "Đón 5 concert trong 6 tuần, VEC thành ‘bến đỗ’ của những sự kiện ‘Bắc tiến’ - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlbkxUSE5UQ1NQRzN5MGRkMmR0aW94UEJNM3BhbkpncGV6SGRjZGhCZnlKWThXR2xtVU9FcHRZWkV2Mms5M2dqcENzVmQ0aXoxeTVV?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlbkxUSE5UQ1NQRzN5MGRkMmR0aW94UEJNM3BhbkpncGV6SGRjZGhCZnlKWThXR2xtVU9FcHRZWkV2Mms5M2dqcENzVmQ0aXoxeTVV?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "source_name": "شبكة تواصل الإخبارية",
-      "published_at": "2026-12-16T13:03:50+00:00",
-      "description": "Đón 5 concert trong 6 tuần, VEC thành ‘bến đỗ’ của những sự kiện ‘Bắc tiến’ &nbsp;&nbsp; شبكة تواصل الإخبارية",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247629+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921340+00:00"
     },
     {
       "id": "50c09676a5977e2f3011",
@@ -651,7 +391,7 @@
       "description": "TAND hai cấp thành phố Hà Nội năm 2027: Giữ vững kỷ cương, nâng cao chất lượng xét xử &nbsp;&nbsp; tapchitoaan.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184839+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083212+00:00"
     },
     {
       "id": "04a76022ba4b3552734e",
@@ -664,7 +404,7 @@
       "description": "Đón 5 concert trong 6 tuần, VEC thành ‘bến đỗ’ của những sự kiện ‘Bắc tiến’ &nbsp;&nbsp; Báo VietNamNet",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184184+00:00"
+      "discovered_at": "2026-12-17T23:45:21.082503+00:00"
     },
     {
       "id": "342d62d83a43e0c64455",
@@ -677,7 +417,7 @@
       "description": "Hà Nội \"đánh thức\" giá trị chuỗi di tích gắn với Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; Báo Thanh tra",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758485+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084471+00:00"
     },
     {
       "id": "fa4c589998b593ed173f",
@@ -690,7 +430,7 @@
       "description": "Phát huy giá trị lịch sử của Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.185694+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084152+00:00"
     },
     {
       "id": "5702c8d3c0890d449aaa",
@@ -703,20 +443,7 @@
       "description": "Phát huy giá trị lịch sử Lời kêu gọi Toàn quốc kháng chiến trong kỷ nguyên mới &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.185519+00:00"
-    },
-    {
-      "id": "d43decc6da0385a19edb",
-      "title": "Lan tỏa giá trị lịch sử 80 năm Lời kêu gọi Toàn quốc kháng chiến - BÁO SÀI GÒN GIẢI PHÓNG",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlZ2X0xTaGNodURxcDc2a2x4YklPR3YxYkttTVhHblZFczNjcHE2VXZCYTVRUGNQd0lGODBNWl9jaXl1VUZHNW43RjhuN25FZDJCRGtqVXZrTVNXeS1Ya2hiWVRhLWVhc0luRDVfYUtsZTRKU0lMNHJwaklySXp6dEVDaUhFQUtTSHFYYTctVTJmaXdEOEROQUxteGFYcF95Z1BhOEQ4WQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlZ2X0xTaGNodURxcDc2a2x4YklPR3YxYkttTVhHblZFczNjcHE2VXZCYTVRUGNQd0lGODBNWl9jaXl1VUZHNW43RjhuN25FZDJCRGtqVXZrTVNXeS1Ya2hiWVRhLWVhc0luRDVfYUtsZTRKU0lMNHJwaklySXp6dEVDaUhFQUtTSHFYYTctVTJmaXdEOEROQUxteGFYcF95Z1BhOEQ4WQ?oc=5",
-      "publisher": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "source_name": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "published_at": "2026-12-16T10:27:39+00:00",
-      "description": "Lan tỏa giá trị lịch sử 80 năm Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; BÁO SÀI GÒN GIẢI PHÓNG",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.756972+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083986+00:00"
     },
     {
       "id": "f7233caab1ca7c033f75",
@@ -729,46 +456,7 @@
       "description": "60 ngày đêm kiên cường bảo vệ Thủ đô đã thể hiện trọn vẹn một Hà Nội anh hùng &nbsp;&nbsp; Tạp chí Người Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757509+00:00"
-    },
-    {
-      "id": "7dd8540282e7e14bb8d2",
-      "title": "“Ước hẹn thanh tân” – Khúc hát về tình yêu và khí phách người Hà Nội - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGVRUFcycUZ3aFc5UjFrT2lEeDIwWnRZYU90ZXVCdzhWSTluWHJsR2JVV0JoNWRkYXd5eWVCekVFemxqYVEyejczdWZlSG5mc1diRERCeVdWRTF4NEQyWktxdjRqOUI2Vmh5TVlsdUF2WVZfWUpyOFNwZHotYkZEeDhEQlhnQ2pDTm9STU9IVU5JdUVNVHVxNlcyWXBRZw?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGVRUFcycUZ3aFc5UjFrT2lEeDIwWnRZYU90ZXVCdzhWSTluWHJsR2JVV0JoNWRkYXd5eWVCekVFemxqYVEyejczdWZlSG5mc1diRERCeVdWRTF4NEQyWktxdjRqOUI2Vmh5TVlsdUF2WVZfWUpyOFNwZHotYkZEeDhEQlhnQ2pDTm9STU9IVU5JdUVNVHVxNlcyWXBRZw?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-16T09:40:03+00:00",
-      "description": "“Ước hẹn thanh tân” – Khúc hát về tình yêu và khí phách người Hà Nội &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758623+00:00"
-    },
-    {
-      "id": "4b2793c7458f8125cd63",
-      "title": "80 năm Lời kêu gọi Toàn quốc kháng chiến: Phát huy giá trị lịch sử trong thời đại mới - Báo Kinh tế đô thị",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTZhTGpnNGRoQmlCRHpaQXZ5SnNSaElpZTBNWEkxRFZVbHhNa09GVjhzSUdYR1g0QjdqQUdnZ2dwemlHYWE4aWJkTFpqWDlDMGVkVWhBUThNbkd2V1FPMFRZLXVlTmNrbmxTNlJCODU1dzg3dXhkVDc4ekNJbFNvdUVGOE1rWlhDU0FYR1Y2TGl6ejJpa0tpNkpOUHNCOGNVd2JYejE2VnFBcG9pcDZVUjVvZVBodzhzRmlR?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTZhTGpnNGRoQmlCRHpaQXZ5SnNSaElpZTBNWEkxRFZVbHhNa09GVjhzSUdYR1g0QjdqQUdnZ2dwemlHYWE4aWJkTFpqWDlDMGVkVWhBUThNbkd2V1FPMFRZLXVlTmNrbmxTNlJCODU1dzg3dXhkVDc4ekNJbFNvdUVGOE1rWlhDU0FYR1Y2TGl6ejJpa0tpNkpOUHNCOGNVd2JYejE2VnFBcG9pcDZVUjVvZVBodzhzRmlR?oc=5",
-      "publisher": "Báo Kinh tế đô thị",
-      "source_name": "Báo Kinh tế đô thị",
-      "published_at": "2026-12-16T09:22:07+00:00",
-      "description": "80 năm Lời kêu gọi Toàn quốc kháng chiến: Phát huy giá trị lịch sử trong thời đại mới &nbsp;&nbsp; Báo Kinh tế đô thị",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757005+00:00"
-    },
-    {
-      "id": "ac061579485a6d67138f",
-      "title": "Tầm vóc chiến lược và nghệ thuật quân sự độc đáo của 60 ngày đêm bảo vệ Thủ đô - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnpRU2FSOU9QcV9Mdl9iaVExWmh3NmplTVJESk1OeGNacUpwQzlwS0lWem80ZGtrUnVwS0lfdWFkRzEzSVBLX0JmRkJxeEd4RmN5cFpZNHdsZHhKUlc1QWQtZGctekY3SDFVSDBmTFJmVnM0aElOUWxTYVRKdVhjcUFVS2R1MVM4ZU96MGcxdmZsX3BUTGtqaEtoS2VwNndGREgwMGY1S0NpeWJHVVdtbURCc0NBYkU?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnpRU2FSOU9QcV9Mdl9iaVExWmh3NmplTVJESk1OeGNacUpwQzlwS0lWem80ZGtrUnVwS0lfdWFkRzEzSVBLX0JmRkJxeEd4RmN5cFpZNHdsZHhKUlc1QWQtZGctekY3SDFVSDBmTFJmVnM0aElOUWxTYVRKdVhjcUFVS2R1MVM4ZU96MGcxdmZsX3BUTGtqaEtoS2VwNndGREgwMGY1S0NpeWJHVVdtbURCc0NBYkU?oc=5",
-      "publisher": "Laodong.vn",
-      "source_name": "Laodong.vn",
-      "published_at": "2026-12-16T08:04:32+00:00",
-      "description": "Tầm vóc chiến lược và nghệ thuật quân sự độc đáo của 60 ngày đêm bảo vệ Thủ đô &nbsp;&nbsp; Laodong.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758800+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084089+00:00"
     },
     {
       "id": "69c8ef638a8c1cefb96b",
@@ -781,7 +469,7 @@
       "description": "Hội chợ triển lãm sản phẩm thủ công mỹ nghệ năm 2026 &nbsp;&nbsp; Vietnam.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.851382+00:00"
+      "discovered_at": "2026-12-17T23:45:25.480200+00:00"
     },
     {
       "id": "09cb01e11ec408225a9a",
@@ -794,20 +482,7 @@
       "description": "60 ngày đêm kiên cường bảo vệ Thủ đô đã thể hiện trọn vẹn một Hà Nội ngàn năm văn hiến và anh hùng &nbsp;&nbsp; Thành ủy Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757811+00:00"
-    },
-    {
-      "id": "e5694dfe4a8c552bd419",
-      "title": "Phường Cửa Nam tri ân các nhân chứng lịch sử, thân nhân liệt sĩ trong 60 Ngày đêm bảo vệ Thủ đô - Tạp chí Người Hà Nội",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYl9uVWxUNEpQUDZQYzU5MTRpQnR2cjlqYnBITm1OQnlIZGdMUGlaWm9VaHMxWVdGc3FUS2NZR2piMHZMVW9mOW9meS1NQUV4UFN2aXBzOExOZlFjR3llVVhpbjIwWENhbGsweUpVUmZxcmZyLUFwYV9mUTR2WGp1enRSa1AyWnVkaEFjUkc4Y24wdnowN3ZEenBCUE81R2l1LVRBNF9YT2R1ZUpGUXFSME5nN0xYbGxvVkNSeDd2Z2N0Rkw4dlhB?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYl9uVWxUNEpQUDZQYzU5MTRpQnR2cjlqYnBITm1OQnlIZGdMUGlaWm9VaHMxWVdGc3FUS2NZR2piMHZMVW9mOW9meS1NQUV4UFN2aXBzOExOZlFjR3llVVhpbjIwWENhbGsweUpVUmZxcmZyLUFwYV9mUTR2WGp1enRSa1AyWnVkaEFjUkc4Y24wdnowN3ZEenBCUE81R2l1LVRBNF9YT2R1ZUpGUXFSME5nN0xYbGxvVkNSeDd2Z2N0Rkw4dlhB?oc=5",
-      "publisher": "Tạp chí Người Hà Nội",
-      "source_name": "Tạp chí Người Hà Nội",
-      "published_at": "2026-12-16T07:03:00+00:00",
-      "description": "Phường Cửa Nam tri ân các nhân chứng lịch sử, thân nhân liệt sĩ trong 60 Ngày đêm bảo vệ Thủ đô &nbsp;&nbsp; Tạp chí Người Hà Nội",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758749+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084511+00:00"
     },
     {
       "id": "0176705ba7241a59f81e",
@@ -820,20 +495,7 @@
       "description": "Hà Nội nghiên cứu mở Apple Store, thu hút đầu tư công nghệ cao &nbsp;&nbsp; Mekong ASEAN",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186142+00:00"
-    },
-    {
-      "id": "3b36ebca6b90e2d86490",
-      "title": "Sức sống trường tồn suốt 80 năm qua Lời kêu gọi Toàn quốc kháng chiến - Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRVSWlhUU5VdUh3X2dOYlc3ek9lR0xhOGxfd25OQWdKakhQbFhlT00xTWJnZlFIN3Y4amVIQXFXMlVYWVg0TjZoa3N3czZRcEJ6YkJCUVFyWk5lQzBqWmhhTFFhN1p4M0IwUzZFeUxOTWROdlNWZHJxOU1OdHpuV2FabXZnbTM0aURCdEFpbF9fNm1iemxTaGJtRFVRUElEU2UwdmlZQ0ZNX2c?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRVSWlhUU5VdUh3X2dOYlc3ek9lR0xhOGxfd25OQWdKakhQbFhlT00xTWJnZlFIN3Y4amVIQXFXMlVYWVg0TjZoa3N3czZRcEJ6YkJCUVFyWk5lQzBqWmhhTFFhN1p4M0IwUzZFeUxOTWROdlNWZHJxOU1OdHpuV2FabXZnbTM0aURCdEFpbF9fNm1iemxTaGJtRFVRUElEU2UwdmlZQ0ZNX2c?oc=5",
-      "publisher": "Báo Tin tức và Dân tộc - TTXVN",
-      "source_name": "Báo Tin tức và Dân tộc - TTXVN",
-      "published_at": "2026-12-16T04:22:36+00:00",
-      "description": "Sức sống trường tồn suốt 80 năm qua Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757602+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084606+00:00"
     },
     {
       "id": "4115a27d321e866c21ea",
@@ -846,7 +508,7 @@
       "description": "Dàn sao Việt bất ngờ cùng xuất hiện tại căn nhà mặt phố 2 tầng giữa lòng Hà Nội để tham gia sự kiện đặc biệt: Có cả con gái \"vua hàng hiệu\" Johnathan Hạnh Nguyễn &nbsp;&nbsp; CafeF",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759858+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084337+00:00"
     },
     {
       "id": "b74c42037362e8e43b54",
@@ -859,72 +521,7 @@
       "description": "Ký ức 80 năm Ngày toàn quốc kháng chiến: Triển lãm chuyên đề “Hà Nội 60 ngày đêm khói lửa” &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.327056+00:00"
-    },
-    {
-      "id": "d4f2e3880035b8519752",
-      "title": "Phát huy giá trị lịch sử Lời kêu gọi Toàn quốc kháng chiến trong kỷ nguyên mới - thethaovanhoa.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjZ4T2I2eUU2Und0dEtwT29FU1hQb1AzaFFYNVVjaU1zTlgyR0NCU282cHNIN0s2UGdTbE8xcXY4MVpza09OTzZNSlJYTk5LZExXcnBKNWdhZVk2dXJKdTVuMmhxOUlJMnp5YV9taGItVmRhU2x5ZEVKdExNWC1Yb2hlWjVIRGlIUklVU3Vta1R4QzBwN2hCczZ2dE53elFhSmstZXB2Z2NGNkZaRG9BMUNMUkxYbHoxbFdFTzRBRUUyRW8?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjZ4T2I2eUU2Und0dEtwT29FU1hQb1AzaFFYNVVjaU1zTlgyR0NCU282cHNIN0s2UGdTbE8xcXY4MVpza09OTzZNSlJYTk5LZExXcnBKNWdhZVk2dXJKdTVuMmhxOUlJMnp5YV9taGItVmRhU2x5ZEVKdExNWC1Yb2hlWjVIRGlIUklVU3Vta1R4QzBwN2hCczZ2dE53elFhSmstZXB2Z2NGNkZaRG9BMUNMUkxYbHoxbFdFTzRBRUUyRW8?oc=5",
-      "publisher": "thethaovanhoa.vn",
-      "source_name": "thethaovanhoa.vn",
-      "published_at": "2026-12-16T03:46:00+00:00",
-      "description": "Phát huy giá trị lịch sử Lời kêu gọi Toàn quốc kháng chiến trong kỷ nguyên mới &nbsp;&nbsp; thethaovanhoa.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759562+00:00"
-    },
-    {
-      "id": "ced5b129fb22439e690d",
-      "title": "Ký ức 80 năm Ngày toàn quốc kháng chiến: Cảm xúc mùa Đông năm 1946 qua không gian trưng bày tại Bảo tàng Lịch sử Quốc gia - Thông tấn xã Việt Nam (TTXVN)",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdy1wUWVBSnBnZ3hXQ0o3OUZYM3F2NmpWVUdJOE84cGJIMXdrZU1NSGdQTlVvcjNGZXp2aVEtaTItUFdSRXZaWW9BOFhJcXByQXF4NzhUS1YwajlWbERBdUZ1VGU2MzlRWF90b2xEa1BONTVMZ2xaM1Z2RFZnUU9ub0hrMXgzdHEySC1qeTlrYm04T3NVOXBONHBmUlJlejVjQjhRQzVpSDVMNWMzeWp3YUxva2plNkxXTG5tdWVxS2tBVHBlM0p6U05jbUtvZHk4c3FSeXFFTkNULVBpajVWWnUzRnJZNkRZN3VtaDktMFFObUUxVkRUb2pyRk81Z2tKMDRiYkVTSGo1bW8?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdy1wUWVBSnBnZ3hXQ0o3OUZYM3F2NmpWVUdJOE84cGJIMXdrZU1NSGdQTlVvcjNGZXp2aVEtaTItUFdSRXZaWW9BOFhJcXByQXF4NzhUS1YwajlWbERBdUZ1VGU2MzlRWF90b2xEa1BONTVMZ2xaM1Z2RFZnUU9ub0hrMXgzdHEySC1qeTlrYm04T3NVOXBONHBmUlJlejVjQjhRQzVpSDVMNWMzeWp3YUxva2plNkxXTG5tdWVxS2tBVHBlM0p6U05jbUtvZHk4c3FSeXFFTkNULVBpajVWWnUzRnJZNkRZN3VtaDktMFFObUUxVkRUb2pyRk81Z2tKMDRiYkVTSGo1bW8?oc=5",
-      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
-      "source_name": "Thông tấn xã Việt Nam (TTXVN)",
-      "published_at": "2026-12-16T03:22:43+00:00",
-      "description": "Ký ức 80 năm Ngày toàn quốc kháng chiến: Cảm xúc mùa Đông năm 1946 qua không gian trưng bày tại Bảo tàng Lịch sử Quốc gia &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757668+00:00"
-    },
-    {
-      "id": "75b1cf30cdc9cb85031c",
-      "title": "80 năm ngày Toàn quốc kháng chiến: Trưng bày \"Hà Nội 60 ngày đêm khói lửa\" - Thông tấn xã Việt Nam (TTXVN)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGdIMmhDZnVDTEE0WFIxSTRKV0x6aUh0UVZZZEtsallXRVIwYUczcGM0d1E1MEhUYm9NTlRkR0prOEptN2dwVXZyME9ZcGZ5WGtDblliaWU0WGVEWVRVRWtvMV9JLXI4dER5aEgyTWc0NlhEZklGTEdoZVluYnVwQXlTNHFKbW41dHlJSXFZYloydWMxYzY3WmhlQkVnYnA4ZWUtNmJBeXFxNzQ5YXl5MXFNc25HTDBtWGZSVWs5ZUduYUhWOFNXZVl3TXljYjdxN24yMw?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGdIMmhDZnVDTEE0WFIxSTRKV0x6aUh0UVZZZEtsallXRVIwYUczcGM0d1E1MEhUYm9NTlRkR0prOEptN2dwVXZyME9ZcGZ5WGtDblliaWU0WGVEWVRVRWtvMV9JLXI4dER5aEgyTWc0NlhEZklGTEdoZVluYnVwQXlTNHFKbW41dHlJSXFZYloydWMxYzY3WmhlQkVnYnA4ZWUtNmJBeXFxNzQ5YXl5MXFNc25HTDBtWGZSVWs5ZUduYUhWOFNXZVl3TXljYjdxN24yMw?oc=5",
-      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
-      "source_name": "Thông tấn xã Việt Nam (TTXVN)",
-      "published_at": "2026-12-16T03:00:00+00:00",
-      "description": "80 năm ngày Toàn quốc kháng chiến: Trưng bày \"Hà Nội 60 ngày đêm khói lửa\" &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757948+00:00"
-    },
-    {
-      "id": "9132f89dd7a1deef5495",
-      "title": "Lan tỏa giá trị lịch sử qua trưng bày “Hà Nội 60 ngày đêm khói lửa” - Báo Quân đội nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVZUNmNYWkhWSkFtVHZzd2RRbXRzU08wNnNKUUFkSHRLajlCcVhYdDVxbEZicHNfXzl3Z3owV25CYzFNVTNkQUVjdldCRUdKeUo2UG1BMVFrb1p3eE5janhlNHk3bXpldjdUSHJtZzM5QVV3RDV0WTVZMmRKS3g5dGkxajM3Q0pKbDFFN25hY2VvaGxTN1NwcnBHY1BldlZsSlJDbVNURkZWN0NRWWYw?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVZUNmNYWkhWSkFtVHZzd2RRbXRzU08wNnNKUUFkSHRLajlCcVhYdDVxbEZicHNfXzl3Z3owV25CYzFNVTNkQUVjdldCRUdKeUo2UG1BMVFrb1p3eE5janhlNHk3bXpldjdUSHJtZzM5QVV3RDV0WTVZMmRKS3g5dGkxajM3Q0pKbDFFN25hY2VvaGxTN1NwcnBHY1BldlZsSlJDbVNURkZWN0NRWWYw?oc=5",
-      "publisher": "Báo Quân đội nhân dân",
-      "source_name": "Báo Quân đội nhân dân",
-      "published_at": "2026-12-16T02:57:05+00:00",
-      "description": "Lan tỏa giá trị lịch sử qua trưng bày “Hà Nội 60 ngày đêm khói lửa” &nbsp;&nbsp; Báo Quân đội nhân dân",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759196+00:00"
-    },
-    {
-      "id": "a9fb154a170c1311abd3",
-      "title": "Tái hiện khoảnh khắc lịch sử - Lễ chào cờ Ngày Giải phóng Thủ đô - Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVZMaENLb2QwWnBCTUotb011MWhSVUZGS2wxakdjTUxhQnJYVVBBYlVia1Z2d2p3cEkzNnRPVjhQTlRFSkxobUt1QUZCRkYxR0Y3aFExTEt0UVRMMnZYOC0yUGRMX1hBRFdVNUFldzdOeDJldkRvMF8xYVhESUhqRUVNRjMtaUhZVXAzWVZNSWRHMUlZNWN5TjVhTQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVZMaENLb2QwWnBCTUotb011MWhSVUZGS2wxakdjTUxhQnJYVVBBYlVia1Z2d2p3cEkzNnRPVjhQTlRFSkxobUt1QUZCRkYxR0Y3aFExTEt0UVRMMnZYOC0yUGRMX1hBRFdVNUFldzdOeDJldkRvMF8xYVhESUhqRUVNRjMtaUhZVXAzWVZNSWRHMUlZNWN5TjVhTQ?oc=5",
-      "publisher": "Báo Hànộimới",
-      "source_name": "Báo Hànộimới",
-      "published_at": "2026-12-16T01:37:38+00:00",
-      "description": "Tái hiện khoảnh khắc lịch sử - Lễ chào cờ Ngày Giải phóng Thủ đô &nbsp;&nbsp; Báo Hànộimới",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759472+00:00"
+      "discovered_at": "2026-12-17T23:45:24.026031+00:00"
     },
     {
       "id": "60752870c9993bef4800",
@@ -937,33 +534,7 @@
       "description": "Lễ hội cà phê Buôn Ma Thuột lần thứ 10 năm 2027 hướng đến định vị “Buôn Ma Thuột – Thủ phủ Cà phê Robusta thế giới” &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850041+00:00"
-    },
-    {
-      "id": "72f90fdb10125866fc61",
-      "title": "Hà Nội tổ chức nhiều hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến - Báo Công Lý",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUERMWGhoc3NBUVhlUW9mX2o1a3hfVHVobUhHbkxuV2lYYS10eGo5OXFQaWo0N2hnTGs2NGM5UkRHb3IyNk9seHk1SjVobzFpbTUzLXF0eHJvRDJ6X2YzRG1za2hwWGtKTHBWUWQyOFJoaDNBdzNzTThIbThBbjJQWEUzb1Q1VWJ4WEY1amcxajhxMG9KRzM0YmJ2aktTX1ZjY2pDdA?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUERMWGhoc3NBUVhlUW9mX2o1a3hfVHVobUhHbkxuV2lYYS10eGo5OXFQaWo0N2hnTGs2NGM5UkRHb3IyNk9seHk1SjVobzFpbTUzLXF0eHJvRDJ6X2YzRG1za2hwWGtKTHBWUWQyOFJoaDNBdzNzTThIbThBbjJQWEUzb1Q1VWJ4WEY1amcxajhxMG9KRzM0YmJ2aktTX1ZjY2pDdA?oc=5",
-      "publisher": "Báo Công Lý",
-      "source_name": "Báo Công Lý",
-      "published_at": "2026-12-16T00:23:01+00:00",
-      "description": "Hà Nội tổ chức nhiều hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; Báo Công Lý",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757390+00:00"
-    },
-    {
-      "id": "33f4c95ca74d9c6a7122",
-      "title": "V Concert 2026 sẽ diễn ra tại Vũng Tàu, TP. Hồ Chí Minh vào ngày 20/12 - VTVgo",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OSWFKNjRTWXViTF82clVMbTU5cmR3OHJ0T1Rkcm5GVTJCWDhIeUZoQktBbVN4b0ZMMUItelZuYnc?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OSWFKNjRTWXViTF82clVMbTU5cmR3OHJ0T1Rkcm5GVTJCWDhIeUZoQktBbVN4b0ZMMUItelZuYnc?oc=5",
-      "publisher": "VTVgo",
-      "source_name": "VTVgo",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "description": "V Concert 2026 sẽ diễn ra tại Vũng Tàu, TP. Hồ Chí Minh vào ngày 20/12 &nbsp;&nbsp; VTVgo",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246333+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479267+00:00"
     },
     {
       "id": "429129dd5f3cd3742072",
@@ -976,7 +547,7 @@
       "description": "Sơn Tùng M-TP xuống phố gặp fan trước khi ra MV &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246923+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921543+00:00"
     },
     {
       "id": "4fbaa5a9b26df36aae49",
@@ -989,7 +560,7 @@
       "description": "Michael Bublé sắp đến Việt Nam biểu diễn &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247215+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921706+00:00"
     },
     {
       "id": "41301ce4c897b59ebb73",
@@ -1002,7 +573,7 @@
       "description": "Lần đầu tiên một người mẹ đăng quang Miss Universe &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247273+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921746+00:00"
     },
     {
       "id": "ad4d50f66f4c27362087",
@@ -1015,7 +586,7 @@
       "description": "Bộ phim \"Avengers: Doomsday\" ra mắt khán giả tại nhiều quốc gia &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247454+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921864+00:00"
     },
     {
       "id": "ce95e302ae099203989a",
@@ -1028,7 +599,7 @@
       "description": "Ca khúc \"Việt Nam kiêu hãnh\" đạt mốc 100 triệu lượt nghe &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247483+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921883+00:00"
     },
     {
       "id": "1ffe3e1907f9664659bd",
@@ -1041,7 +612,7 @@
       "description": "Những câu chuyện được ấp ủ trong album \"Thùy\" của Hoàng Thùy Linh &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247540+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921902+00:00"
     },
     {
       "id": "da3654f9753ab42f037c",
@@ -1054,7 +625,7 @@
       "description": "Nguyễn Yến Vy - Bản lĩnh tuổi 19 trên sân khấu âm nhạc &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245455+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920444+00:00"
     },
     {
       "id": "fd28ba008b2dab41dd80",
@@ -1067,20 +638,7 @@
       "description": "Ký ức 80 năm Ngày toàn quốc kháng chiến: Vinh quang ngày trở về &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757328+00:00"
-    },
-    {
-      "id": "efe784dc779b3027282d",
-      "title": "Phát huy giá trị lịch sử của Lời kêu gọi Toàn quốc kháng chiến - Thông tấn xã Việt Nam (TTXVN)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQzNsd0twcmYyWFhjSnhLdGNBVXNkRG9UbEV2VlAtSmE3UWsydjdwWUl0TWpVZTgyMmdVU29kT2xPZC1TaUdhVlNIcEN6UlAwNlpMMTI1aVJaa05BZHlseEdfNHRkeGw1b3dUZzFIRGVXNTZxZkNDN0xDbjlvRkZwa0I4X1RlTG1zdzFFQWZva3VVVUxaRlVsd1BoTDJaTms?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQzNsd0twcmYyWFhjSnhLdGNBVXNkRG9UbEV2VlAtSmE3UWsydjdwWUl0TWpVZTgyMmdVU29kT2xPZC1TaUdhVlNIcEN6UlAwNlpMMTI1aVJaa05BZHlseEdfNHRkeGw1b3dUZzFIRGVXNTZxZkNDN0xDbjlvRkZwa0I4X1RlTG1zdzFFQWZva3VVVUxaRlVsd1BoTDJaTms?oc=5",
-      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
-      "source_name": "Thông tấn xã Việt Nam (TTXVN)",
-      "published_at": "2026-12-15T21:25:47+00:00",
-      "description": "Phát huy giá trị lịch sử của Lời kêu gọi Toàn quốc kháng chiến &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.756793+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084022+00:00"
     },
     {
       "id": "1e44cb4a2ea22922cdfa",
@@ -1093,7 +651,20 @@
       "description": "Hà Nội trở thành điểm hẹn của những trải nghiệm sáng tạo &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.849946+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479179+00:00"
+    },
+    {
+      "id": "c4e894118839876f6b8a",
+      "title": "Concert 'Tinh Hà Say Hi' tại Hà Nội: Best 5 diễn solo 'cực cháy', bố mẹ xuất hiện khiến dàn nghệ sĩ xúc động - tin.skydoor.net",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmtTbjIzc3o2cUptN2VsRXF6TVFQdTdmbFBUQzFFT2txZi12TmVnSVE1NFBNMDRrN0Y4anBIQlFCTm5MODQwZjdRRklHa0x3THVaQThscUw2RzhrZ3pXOHFFOGw4amNNWm5CeVpjQVQtMFFwaEF4SUtYZU81V0lRaHB3OGNKbjdzU2lOTmY5a29YZTNNWkszOFYwRElJaXNVcERRbExmWQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmtTbjIzc3o2cUptN2VsRXF6TVFQdTdmbFBUQzFFT2txZi12TmVnSVE1NFBNMDRrN0Y4anBIQlFCTm5MODQwZjdRRklHa0x3THVaQThscUw2RzhrZ3pXOHFFOGw4amNNWm5CeVpjQVQtMFFwaEF4SUtYZU81V0lRaHB3OGNKbjdzU2lOTmY5a29YZTNNWkszOFYwRElJaXNVcERRbExmWQ?oc=5",
+      "publisher": "tin.skydoor.net",
+      "source_name": "tin.skydoor.net",
+      "published_at": "2026-12-15T15:39:07+00:00",
+      "description": "Concert 'Tinh Hà Say Hi' tại Hà Nội: Best 5 diễn solo 'cực cháy', bố mẹ xuất hiện khiến dàn nghệ sĩ xúc động &nbsp;&nbsp; tin.skydoor.net",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920976+00:00"
     },
     {
       "id": "895a246a0efe85e74e80",
@@ -1106,20 +677,7 @@
       "description": "Hà Nội tái hiện 60 ngày đêm khói lửa qua 120 hình ảnh tại triển lãm &nbsp;&nbsp; Laodong.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325160+00:00"
-    },
-    {
-      "id": "bec2e6c04306e2c1a34e",
-      "title": "Khơi dậy ký ức hào hùng qua chuỗi hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến - Báo Văn Hóa",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOG1KbncxQmxiOENVZGVNYkJQNkVYUFktcUhwNVBzNUZ4Q1JhTVFhY2w5ak9UeGdYN0NmR0pKb1FBM2VxS2JVNk5pV21haXd1Ql9ma3ZWSmlSTGhLZVNWd1AyYUtza1MwS0RIUEkxaGxTclB2R3lpSmt1LXV5TFlrNllWSWc5VjM1OVNHcDRMUTdkUW5PLTBNNEdnbFlrWWNZRXAxWlNfdjhEYVB6MldZQw?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOG1KbncxQmxiOENVZGVNYkJQNkVYUFktcUhwNVBzNUZ4Q1JhTVFhY2w5ak9UeGdYN0NmR0pKb1FBM2VxS2JVNk5pV21haXd1Ql9ma3ZWSmlSTGhLZVNWd1AyYUtza1MwS0RIUEkxaGxTclB2R3lpSmt1LXV5TFlrNllWSWc5VjM1OVNHcDRMUTdkUW5PLTBNNEdnbFlrWWNZRXAxWlNfdjhEYVB6MldZQw?oc=5",
-      "publisher": "Báo Văn Hóa",
-      "source_name": "Báo Văn Hóa",
-      "published_at": "2026-12-15T12:43:45+00:00",
-      "description": "Khơi dậy ký ức hào hùng qua chuỗi hoạt động kỷ niệm 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; Báo Văn Hóa",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757132+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024555+00:00"
     },
     {
       "id": "d5a80a70598a4bb0668b",
@@ -1132,7 +690,7 @@
       "description": "Chạy đua với thời gian cho đêm chung kết Tiếng hát Hà Nội &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245675+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920572+00:00"
     },
     {
       "id": "d1bd4b06c369b94303de",
@@ -1145,7 +703,7 @@
       "description": "Hà Nội trao giải thi thiết kế kết hợp triển lãm tinh hoa làng nghề &nbsp;&nbsp; Báo Nhân Dân điện tử",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.327215+00:00"
+      "discovered_at": "2026-12-17T23:45:24.026189+00:00"
     },
     {
       "id": "1d11469c8e8064bcd16a",
@@ -1158,20 +716,20 @@
       "description": "Tiếng hát Hà Nội 2026: Trước đêm chung kết dòng nhạc thính phòng &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245567+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920508+00:00"
     },
     {
-      "id": "4865489be05e779b4471",
-      "title": "Hà Nội tái hiện hào khí mùa Đông năm 1946 qua chương trình nghệ thuật ‘Lũy hoa’ - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2NvTVV5Qjl5ZlpPN0hhcnk4T0tyS2Nya0VZS3BmTThiV0JWcUVfWWhEUC1wUWNxenUtUW41QjZWb3ByWHUwQ3VjeW1GdFN1dzdVUzVzR29vMUNOcVZCSDZhQi1DSzJkZExWZHp5b3RTOTFwVmE0NWRqZUg1VTBlc1k2OUdMZ0pjZWNSMmoxcFJpclRDV2QwaFhldWI4TzdwSWc?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2NvTVV5Qjl5ZlpPN0hhcnk4T0tyS2Nya0VZS3BmTThiV0JWcUVfWWhEUC1wUWNxenUtUW41QjZWb3ByWHUwQ3VjeW1GdFN1dzdVUzVzR29vMUNOcVZCSDZhQi1DSzJkZExWZHp5b3RTOTFwVmE0NWRqZUg1VTBlc1k2OUdMZ0pjZWNSMmoxcFJpclRDV2QwaFhldWI4TzdwSWc?oc=5",
-      "publisher": "Vietnam.vn",
-      "source_name": "Vietnam.vn",
-      "published_at": "2026-12-15T09:56:05+00:00",
-      "description": "Hà Nội tái hiện hào khí mùa Đông năm 1946 qua chương trình nghệ thuật ‘Lũy hoa’ &nbsp;&nbsp; Vietnam.vn",
+      "id": "2951b877bce9a03e5db4",
+      "title": "Quốc Thiên nối dài hành trình Skynote tại Hà Nội - tin.skydoor.net",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVN1SFVpaXgzSFpudFczakk3ekcwTXVTRDdyYnVZTVd3R0lnQVdSWUQwUkhsOWQ0VW84dV9uX0FSSHN5S1FBOFRtODRhMU1QR3pMT2JTa0FidlNGX1p1cXRFSjdwNTBtTVVtWFM1eHNkR1VRT1VxNHFMd2lSemRja1dPWkpFVi1JcDQ3MGMwdEd2ZERoS3JJ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVN1SFVpaXgzSFpudFczakk3ekcwTXVTRDdyYnVZTVd3R0lnQVdSWUQwUkhsOWQ0VW84dV9uX0FSSHN5S1FBOFRtODRhMU1QR3pMT2JTa0FidlNGX1p1cXRFSjdwNTBtTVVtWFM1eHNkR1VRT1VxNHFMd2lSemRja1dPWkpFVi1JcDQ3MGMwdEd2ZERoS3JJ?oc=5",
+      "publisher": "tin.skydoor.net",
+      "source_name": "tin.skydoor.net",
+      "published_at": "2026-12-15T09:38:46+00:00",
+      "description": "Quốc Thiên nối dài hành trình Skynote tại Hà Nội &nbsp;&nbsp; tin.skydoor.net",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759681+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921483+00:00"
     },
     {
       "id": "8174533cc609fc958af0",
@@ -1184,7 +742,7 @@
       "description": "Dream Concert Vietnam 2026: Bốn đêm nhạc hội tụ hơn 2.500 khán giả cùng lan tỏa cảm hứng nghệ thuật &nbsp;&nbsp; University of Economics Ho Chi Minh City",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245766+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920647+00:00"
     },
     {
       "id": "62b8279ae8020e90c9d5",
@@ -1197,20 +755,7 @@
       "description": "Hà Nội tổ chức nhiều hoạt động ý nghĩa kỷ niệm 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; thanglong.chinhphu.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757199+00:00"
-    },
-    {
-      "id": "a56a9cd170c9d5093d87",
-      "title": "Hướng tới kỷ niệm 80 năm Ngày Toàn quốc kháng chiến: Dấu ấn lịch sử và khát vọng Thủ đô - Sở hữu Trí tuệ và Sáng tạo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeU9ncFNXQmF2b01ZNU5XclFxdGlVVzdkQjNOUGhpNXZpc1JVZjl2SWpsNk8yRnlYaEpYVFdPX0w2LS1VTC1FS1p6UG5DYTB5R093Q1Jtem5KcDNLY1M1RVE4VGRNekdUcENpR2c5MENUVHdtdGRRQ3ZUTS1zbTZKQWk1M25tUktwNWk1Qkg2V3dCRHNiRnB5UVF5SVpwWEFOVEhRNXE0Vnpfemh2TTFBaHlyMUV1RXRWUVN2RHFYRXFDLXBS?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeU9ncFNXQmF2b01ZNU5XclFxdGlVVzdkQjNOUGhpNXZpc1JVZjl2SWpsNk8yRnlYaEpYVFdPX0w2LS1VTC1FS1p6UG5DYTB5R093Q1Jtem5KcDNLY1M1RVE4VGRNekdUcENpR2c5MENUVHdtdGRRQ3ZUTS1zbTZKQWk1M25tUktwNWk1Qkg2V3dCRHNiRnB5UVF5SVpwWEFOVEhRNXE0Vnpfemh2TTFBaHlyMUV1RXRWUVN2RHFYRXFDLXBS?oc=5",
-      "publisher": "Sở hữu Trí tuệ và Sáng tạo",
-      "source_name": "Sở hữu Trí tuệ và Sáng tạo",
-      "published_at": "2026-12-15T08:51:00+00:00",
-      "description": "Hướng tới kỷ niệm 80 năm Ngày Toàn quốc kháng chiến: Dấu ấn lịch sử và khát vọng Thủ đô &nbsp;&nbsp; Sở hữu Trí tuệ và Sáng tạo",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758556+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083849+00:00"
     },
     {
       "id": "5a83bf8a0c6f4655e5b6",
@@ -1223,7 +768,7 @@
       "description": "Thêm trải nghiệm mới cho mùa Giáng sinh của giới trẻ Hà thành &nbsp;&nbsp; Báo Thanh Niên",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:14.524225+00:00"
+      "discovered_at": "2026-12-17T23:45:28.241502+00:00"
     },
     {
       "id": "d4edcbbb71e9e6e00a1b",
@@ -1236,20 +781,7 @@
       "description": "Dấu ấn Lang Lang trên sân khấu quốc tế và cuộc hẹn tháng 12 tại Hà Nội &nbsp;&nbsp; Báo VietNamNet",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184677+00:00"
-    },
-    {
-      "id": "04639d65f1befa872bc4",
-      "title": "Hội Âm nhạc Hà Nội tìm lời giải chuyển mình, hướng tới công chúng Thủ đô - VOV.VN",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2dNMmh0YW9vMzQyVVUwTUxaRWdHbXRib29GXzlKSElSRFRBRENvNUk2ODVtdmpDcEstdlRhTUpYeVBFVUdORjFrdWhtRFBFUXVxZTlzcUh4bUpaajdGRGpsb0RPcnpfU3l3T3pGTHpaSnViOGduVWxSN01RQmpMWGN2WmJsd3hwTVFUS0tNaFI1Z3RTelhBeElSMnZhWGNJSWoyNUxNOWl0alVGUTJN?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2dNMmh0YW9vMzQyVVUwTUxaRWdHbXRib29GXzlKSElSRFRBRENvNUk2ODVtdmpDcEstdlRhTUpYeVBFVUdORjFrdWhtRFBFUXVxZTlzcUh4bUpaajdGRGpsb0RPcnpfU3l3T3pGTHpaSnViOGduVWxSN01RQmpMWGN2WmJsd3hwTVFUS0tNaFI1Z3RTelhBeElSMnZhWGNJSWoyNUxNOWl0alVGUTJN?oc=5",
-      "publisher": "VOV.VN",
-      "source_name": "VOV.VN",
-      "published_at": "2026-12-15T08:31:45+00:00",
-      "description": "Hội Âm nhạc Hà Nội tìm lời giải chuyển mình, hướng tới công chúng Thủ đô &nbsp;&nbsp; VOV.VN",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850956+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083075+00:00"
     },
     {
       "id": "63dc91a31fdb2f9b06e9",
@@ -1262,7 +794,7 @@
       "description": "SpaceSpeakers đưa văn hóa Hà Nội vào không gian KOSMIK Live Concert với 20.000 khán giả &nbsp;&nbsp; Báo Hànộimới",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245913+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920700+00:00"
     },
     {
       "id": "66151c2c1b42fb4cb928",
@@ -1275,7 +807,7 @@
       "description": "Công bố những khách mời tham gia chương trình Thanh âm Việt Nam &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247323+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921808+00:00"
     },
     {
       "id": "0f2dcaac9c1bc1073a59",
@@ -1288,7 +820,20 @@
       "description": "T-ARA bất ngờ tổ chức fan concert tại TP. Hồ Chí Minh &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247429+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921845+00:00"
+    },
+    {
+      "id": "435aff2a3707d1853eec",
+      "title": "Bộ phim \"Bắt cá ba tay\" dự kiến khởi chiếu ngày 4/12/2026 - VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84MFZOTU9OUnZ2QXRLbGg3aVlCY1J1aGVWc3BNNzJadVhPVldiWUl3c3ZxN3E2NTlzR0tqLThqUU8?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84MFZOTU9OUnZ2QXRLbGg3aVlCY1J1aGVWc3BNNzJadVhPVldiWUl3c3ZxN3E2NTlzR0tqLThqUU8?oc=5",
+      "publisher": "VTVgo",
+      "source_name": "VTVgo",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "description": "Bộ phim \"Bắt cá ba tay\" dự kiến khởi chiếu ngày 4/12/2026 &nbsp;&nbsp; VTVgo",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921921+00:00"
     },
     {
       "id": "e96ea60a4d69783cb8a3",
@@ -1301,33 +846,7 @@
       "description": "Phim “Trại giam hạnh phúc” chốt ngày ra mắt &nbsp;&nbsp; VTVgo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.247653+00:00"
-    },
-    {
-      "id": "469db85b48305bf404bf",
-      "title": "Tái hiện những ngày Toàn quốc kháng chiến trong chương trình nghệ thuật chính luận “Lũy hoa” - Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVc5bE1pTnREN0huVm4tVHBmdjU4dW9neXBxcVJ0U3FmVnBGUUtKZnVBcDhQWWZQVkhHY080LVpHZDctSzVwUTMwX2xuYmhLZjhtRDY3Z1hFNHE2V2l2czJFTERtOEpaZUh0c0tyVk1sYVI1VFVFTXd6Y2ZXQ0RJcmxpU0VvUEtseDZuMEJ4QjhmVG0wd1N2TlBPUVJ3amlKVVZzbkhMNkFRWl9aZmtvTkdURXdtaFI2Q0h1d3Jrb0xoOHda?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVc5bE1pTnREN0huVm4tVHBmdjU4dW9neXBxcVJ0U3FmVnBGUUtKZnVBcDhQWWZQVkhHY080LVpHZDctSzVwUTMwX2xuYmhLZjhtRDY3Z1hFNHE2V2l2czJFTERtOEpaZUh0c0tyVk1sYVI1VFVFTXd6Y2ZXQ0RJcmxpU0VvUEtseDZuMEJ4QjhmVG0wd1N2TlBPUVJ3amlKVVZzbkhMNkFRWl9aZmtvTkdURXdtaFI2Q0h1d3Jrb0xoOHda?oc=5",
-      "publisher": "Báo Nhân Dân điện tử",
-      "source_name": "Báo Nhân Dân điện tử",
-      "published_at": "2026-12-15T07:40:06+00:00",
-      "description": "Tái hiện những ngày Toàn quốc kháng chiến trong chương trình nghệ thuật chính luận “Lũy hoa” &nbsp;&nbsp; Báo Nhân Dân điện tử",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757915+00:00"
-    },
-    {
-      "id": "f5947eb1cf5730c73c99",
-      "title": "80 năm Toàn quốc kháng chiến: Xây dựng Thủ đô văn hiến, văn minh, hiện đại - chinhsachcuocsong.vnanet.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2lMUWYwemVlQld5RUZ5b2VPeTFESUdGRkVIZkxib2xxTk5HaVNrNk1VbXl3RDMwTDB1QzROSkU4cWh2empvWUFOeW92VWNQeThOSDdYN1EwSWstUy1iNGRTNWxVQS1mZmtFV0RXZWl0YjZnSFpxN3dhSGVGZDlYb1NYOE1iVHMxb2MzQ2NWREFQT0wxNFRCZ3VrZUtrdmdfODZtOFlPLXNfY3IxbjhjUllTT2xBcXgwa3RV?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2lMUWYwemVlQld5RUZ5b2VPeTFESUdGRkVIZkxib2xxTk5HaVNrNk1VbXl3RDMwTDB1QzROSkU4cWh2empvWUFOeW92VWNQeThOSDdYN1EwSWstUy1iNGRTNWxVQS1mZmtFV0RXZWl0YjZnSFpxN3dhSGVGZDlYb1NYOE1iVHMxb2MzQ2NWREFQT0wxNFRCZ3VrZUtrdmdfODZtOFlPLXNfY3IxbjhjUllTT2xBcXgwa3RV?oc=5",
-      "publisher": "chinhsachcuocsong.vnanet.vn",
-      "source_name": "chinhsachcuocsong.vnanet.vn",
-      "published_at": "2026-12-15T07:20:00+00:00",
-      "description": "80 năm Toàn quốc kháng chiến: Xây dựng Thủ đô văn hiến, văn minh, hiện đại &nbsp;&nbsp; chinhsachcuocsong.vnanet.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758006+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921939+00:00"
     },
     {
       "id": "b4cb9ddf7cfa62f6bfef",
@@ -1340,33 +859,7 @@
       "description": "Chú rể ở Hà Nội mang tráp lễ đặc biệt hỏi cưới vợ ở Hưng Yên &nbsp;&nbsp; Báo Dân trí",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.851161+00:00"
-    },
-    {
-      "id": "0c55f549f0a36915cbcf",
-      "title": "Từ Carnegie Hall đến Hà Nội và hành trình âm nhạc của Lang Lang - m.nhipcaudautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc254bHo5dVB6LUVObDhYNmdwWC1RR2RaMXVjWkFjSU4yT0JHUDFESWJDRWV1MmtMaWxDSkctSmljY3lvUFJfdjZDM2lyNjA5Z2lCNkFKandPREt0OXY2bmZJX1dMWUNFMjUyUWpWaWx5ejhmMHhnbHg2elk5ZkVkNm1vTnJFdzcwRXZMQVJlalcwSG1Hbk02MEQ5QnNOb2RGUFpXc1VFRkpzUXQyRlQ2UEFzbWtrMmlL?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc254bHo5dVB6LUVObDhYNmdwWC1RR2RaMXVjWkFjSU4yT0JHUDFESWJDRWV1MmtMaWxDSkctSmljY3lvUFJfdjZDM2lyNjA5Z2lCNkFKandPREt0OXY2bmZJX1dMWUNFMjUyUWpWaWx5ejhmMHhnbHg2elk5ZkVkNm1vTnJFdzcwRXZMQVJlalcwSG1Hbk02MEQ5QnNOb2RGUFpXc1VFRkpzUXQyRlQ2UEFzbWtrMmlL?oc=5",
-      "publisher": "m.nhipcaudautu.vn",
-      "source_name": "m.nhipcaudautu.vn",
-      "published_at": "2026-12-15T04:27:00+00:00",
-      "description": "Từ Carnegie Hall đến Hà Nội và hành trình âm nhạc của Lang Lang &nbsp;&nbsp; m.nhipcaudautu.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.185722+00:00"
-    },
-    {
-      "id": "d7c5c072947f35c69b85",
-      "title": "Lan tỏa ký ức Thủ đô nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến - Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlWalpvSXVad1d5R3kyMHlHUVJWTGtldl9yX3NZbUQ2N09OWXAwck9JREx6R0lUcm04SENhVkFFZFVuWmdROEpBYWZvbkZuYmpmLVU5U0FMN2p0RDZwbFNqd2cxeDFZUnJodUwwYzVEOURMRml6M24xMFRiQXFtVnNpS0tfT0tGY0J6ZzVxeHFSZFpSYlRkbEYzY1dKNzFfdjl2U0NUZjI?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlWalpvSXVad1d5R3kyMHlHUVJWTGtldl9yX3NZbUQ2N09OWXAwck9JREx6R0lUcm04SENhVkFFZFVuWmdROEpBYWZvbkZuYmpmLVU5U0FMN2p0RDZwbFNqd2cxeDFZUnJodUwwYzVEOURMRml6M24xMFRiQXFtVnNpS0tfT0tGY0J6ZzVxeHFSZFpSYlRkbEYzY1dKNzFfdjl2U0NUZjI?oc=5",
-      "publisher": "Báo Tin tức và Dân tộc - TTXVN",
-      "source_name": "Báo Tin tức và Dân tộc - TTXVN",
-      "published_at": "2026-12-15T04:21:17+00:00",
-      "description": "Lan tỏa ký ức Thủ đô nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.756941+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479966+00:00"
     },
     {
       "id": "137ac31d99af0fe0a55e",
@@ -1379,7 +872,20 @@
       "description": "Thí sinh tăng tốc tập luyện cho vòng chung kết theo dòng nhạc &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245639+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920550+00:00"
+    },
+    {
+      "id": "61e7d4cec0d4cc37f892",
+      "title": "Chưa ra rạp, \"Avengers: Doomsday\" đã thu nửa tỉ USD, lập kỳ tích tại Ấn Độ - VOV.VN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1Ob3o0M0poVkF6cWNXSGRwSnJnSWNrYVp3RUpjQ3ZobWRadXZvRzRqc05jWGhhVU1PR3pObkpaMzE0WmtyNUwtUUhVTUYxbVNQemVhLUpjNG5jZUZoLXZEeWUxZkJ4cTdVazdKZlc4aVplMkstUkUwZzdhUXRLWThyOGRweGtmZktpaU1fcTQtT3RIbVBmdmVneHpQTzQxdkxXZzBzNU1tRFNx?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1Ob3o0M0poVkF6cWNXSGRwSnJnSWNrYVp3RUpjQ3ZobWRadXZvRzRqc05jWGhhVU1PR3pObkpaMzE0WmtyNUwtUUhVTUYxbVNQemVhLUpjNG5jZUZoLXZEeWUxZkJ4cTdVazdKZlc4aVplMkstUkUwZzdhUXRLWThyOGRweGtmZktpaU1fcTQtT3RIbVBmdmVneHpQTzQxdkxXZzBzNU1tRFNx?oc=5",
+      "publisher": "VOV.VN",
+      "source_name": "VOV.VN",
+      "published_at": "2026-12-15T03:27:37+00:00",
+      "description": "Chưa ra rạp, \"Avengers: Doomsday\" đã thu nửa tỉ USD, lập kỳ tích tại Ấn Độ &nbsp;&nbsp; VOV.VN",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921446+00:00"
     },
     {
       "id": "b9e856a7c3b1840363b3",
@@ -1392,20 +898,7 @@
       "description": "Bài 2 - Từ một đêm diễn đến ngành công nghiệp văn hóa tỷ đô: Hà Nội cần gì? &nbsp;&nbsp; Báo Hànộimới",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757478+00:00"
-    },
-    {
-      "id": "697ae8ceb186d67f2402",
-      "title": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 thành công tốt đẹp - Trung tâm Nội dung số và Truyền thông",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3JyR1VSX09sYUc5bnpQcTFsRXMwdGttTXFKeG5FRDR2Q2tMbzhoeFdTS1U4OU1WdVRlRHowYkFyMUsxbWdBdVFrLTVLMkFFZ09VSEFUcHdXREtNVGdVamVRWVVhbDlQTWh0NTNkVEc1aHV5SGlmeTZpTk1HdnNVQktFRE4xU0xZSmNuUmlNRlhweE40aVZTOVhDa3pmcUJaS0Y3N1U3SzhpTEU?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3JyR1VSX09sYUc5bnpQcTFsRXMwdGttTXFKeG5FRDR2Q2tMbzhoeFdTS1U4OU1WdVRlRHowYkFyMUsxbWdBdVFrLTVLMkFFZ09VSEFUcHdXREtNVGdVamVRWVVhbDlQTWh0NTNkVEc1aHV5SGlmeTZpTk1HdnNVQktFRE4xU0xZSmNuUmlNRlhweE40aVZTOVhDa3pmcUJaS0Y3N1U3SzhpTEU?oc=5",
-      "publisher": "Trung tâm Nội dung số và Truyền thông",
-      "source_name": "Trung tâm Nội dung số và Truyền thông",
-      "published_at": "2026-12-15T01:54:25+00:00",
-      "description": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 thành công tốt đẹp &nbsp;&nbsp; Trung tâm Nội dung số và Truyền thông",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.327601+00:00"
+      "discovered_at": "2026-12-17T23:45:21.082793+00:00"
     },
     {
       "id": "17065405f17632afca5b",
@@ -1418,7 +911,20 @@
       "description": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: Khẳng định nội lực, mở rộng hợp tác vì hòa bình &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850747+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479859+00:00"
+    },
+    {
+      "id": "9688206a7d7d7936ab9c",
+      "title": "Chiếu miễn phí bộ phim \"Hà Nội vùng đứng lên\" - VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB1RDFRMV9hUnRiWXlUVXpsQ2hIWW0yUEIxd2tlbDh4U0Etcy0xQ1hZeE4zSGNualFBMEQ3VXdGLWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB1RDFRMV9hUnRiWXlUVXpsQ2hIWW0yUEIxd2tlbDh4U0Etcy0xQ1hZeE4zSGNualFBMEQ3VXdGLWk?oc=5",
+      "publisher": "VTVgo",
+      "source_name": "VTVgo",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "description": "Chiếu miễn phí bộ phim \"Hà Nội vùng đứng lên\" &nbsp;&nbsp; VTVgo",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921384+00:00"
     },
     {
       "id": "a4f40010c4ad154d0a1e",
@@ -1431,7 +937,7 @@
       "description": "KOSMIK Live Concert 2026: Lan toả văn hoá Hà Nội bằng âm nhạc &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245034+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920179+00:00"
     },
     {
       "id": "50f079db9ac57ecda64b",
@@ -1444,20 +950,7 @@
       "description": "Chương trình Hà Nội buổi sáng | 15/12/2026 &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245708+00:00"
-    },
-    {
-      "id": "37d8cfbbf691d8cdc483",
-      "title": "Lan tỏa giá trị lịch sử qua trưng bày “Hà Nội 60 ngày đêm khói lửa” - Thông tấn xã Việt Nam (TTXVN)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONE5UcEVuSXhtMzQ0bmVxNkJMUFBEZ0VNVVM2dUVUVFZtMnR6bXFsRjVyeVIwaVlJWUdPUzZLT1c5OXVTOFl1VHZRWHZSS01uWUpnSDFYTGlqLXp4TWk2VkZGVHRZY3J6djViMjV1ZmFldE1DcUs5THotWkh3Qm5OU2ZlNHVCakFxMjJyTl9BSHRRZThyWGdhRU5fN2ozUzgtMFJxOE5SQ216QXBZTHVJUFdXMXhFY19JdVlNY2JyNA?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONE5UcEVuSXhtMzQ0bmVxNkJMUFBEZ0VNVVM2dUVUVFZtMnR6bXFsRjVyeVIwaVlJWUdPUzZLT1c5OXVTOFl1VHZRWHZSS01uWUpnSDFYTGlqLXp4TWk2VkZGVHRZY3J6djViMjV1ZmFldE1DcUs5THotWkh3Qm5OU2ZlNHVCakFxMjJyTl9BSHRRZThyWGdhRU5fN2ozUzgtMFJxOE5SQ216QXBZTHVJUFdXMXhFY19JdVlNY2JyNA?oc=5",
-      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
-      "source_name": "Thông tấn xã Việt Nam (TTXVN)",
-      "published_at": "2026-12-14T21:17:16+00:00",
-      "description": "Lan tỏa giá trị lịch sử qua trưng bày “Hà Nội 60 ngày đêm khói lửa” &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758256+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920592+00:00"
     },
     {
       "id": "16b57260df037fabb224",
@@ -1470,7 +963,7 @@
       "description": "KOSMIK LIVE CONCERT 2026 HOMECOMING: Tìm lại Hà Nội của thập niên 2010 &nbsp;&nbsp; Tatler Asia",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246548+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921052+00:00"
     },
     {
       "id": "869708ce634cd0d40cb6",
@@ -1483,7 +976,20 @@
       "description": "Việt Nam ký hơn 1 tỷ USD hợp đồng tại Triển lãm Quốc phòng &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.326662+00:00"
+      "discovered_at": "2026-12-17T23:45:24.025438+00:00"
+    },
+    {
+      "id": "98549ee51b5f77e3599b",
+      "title": "[Video] Triển lãm Quốc phòng quốc tế Việt Nam 2026: Ký kết 23 hợp đồng trị giá hơn 1 tỷ USD - Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmlTcmc2ZEVuekZ4NFRyV1NDUTk5WWprMlFOUmktSTBfMlRxWXU5Y3VZZHZXa3NDSjluR05qc3MwRjBwb2s1QVVkOEhVUGV5MU9IVzNmTmtLSzYzUnlxYXI1SVk1WXFuUXdSbnhCdkczQ1R4dm4wVlp3RGNMSHIwc2JRQ3YzNk5pNlpucmhlVHZqRGFnaTBGcXlKd216WVplRDBmUWljV3laY1ZNb0pUaFczenFKbWxlVVNza254T2s4UQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmlTcmc2ZEVuekZ4NFRyV1NDUTk5WWprMlFOUmktSTBfMlRxWXU5Y3VZZHZXa3NDSjluR05qc3MwRjBwb2s1QVVkOEhVUGV5MU9IVzNmTmtLSzYzUnlxYXI1SVk1WXFuUXdSbnhCdkczQ1R4dm4wVlp3RGNMSHIwc2JRQ3YzNk5pNlpucmhlVHZqRGFnaTBGcXlKd216WVplRDBmUWljV3laY1ZNb0pUaFczenFKbWxlVVNza254T2s4UQ?oc=5",
+      "publisher": "Báo Nhân Dân điện tử",
+      "source_name": "Báo Nhân Dân điện tử",
+      "published_at": "2026-12-14T15:21:02+00:00",
+      "description": "[Video] Triển lãm Quốc phòng quốc tế Việt Nam 2026: Ký kết 23 hợp đồng trị giá hơn 1 tỷ USD &nbsp;&nbsp; Báo Nhân Dân điện tử",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026145+00:00"
     },
     {
       "id": "055c5165410eccb512d8",
@@ -1496,46 +1002,7 @@
       "description": "Bộ Văn hoá, Thể thao và Du lịch và Uỷ ban Nhân dân Thành phố Hà Nội ký kết kế hoạch phối hợp hành động giai đoạn 2026-2030 &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757234+00:00"
-    },
-    {
-      "id": "8aa4f71ad80954a59097",
-      "title": "Hà Nội và Bộ Văn hóa, Thể thao và Du lịch hợp lực tạo động lực tăng trưởng mới - Baodautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2E1eGlDQmI2dE93V24wUTBBRzNyOGVhcWdKY3RNay1qMDB1c2tNajFVbXNLakhVV2dZcVAtM0REd29zdkJzNld2ZkdJWXFtcHBKWXdJWTMtTkNZYnpsN3VxT0w0UnBQbmdXcVVDcEdSUDdPRkEyMU5ZRVhCelpXQ0MzUDZoTmtodExJWmYyMXlFSlVCREV2YlR2Q2paNlhVb0FxdU9PbkpFTVdwR3lV?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2E1eGlDQmI2dE93V24wUTBBRzNyOGVhcWdKY3RNay1qMDB1c2tNajFVbXNLakhVV2dZcVAtM0REd29zdkJzNld2ZkdJWXFtcHBKWXdJWTMtTkNZYnpsN3VxT0w0UnBQbmdXcVVDcEdSUDdPRkEyMU5ZRVhCelpXQ0MzUDZoTmtodExJWmYyMXlFSlVCREV2YlR2Q2paNlhVb0FxdU9PbkpFTVdwR3lV?oc=5",
-      "publisher": "Baodautu.vn",
-      "source_name": "Baodautu.vn",
-      "published_at": "2026-12-14T14:01:00+00:00",
-      "description": "Hà Nội và Bộ Văn hóa, Thể thao và Du lịch hợp lực tạo động lực tăng trưởng mới &nbsp;&nbsp; Baodautu.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757571+00:00"
-    },
-    {
-      "id": "91167f88964a13d725c5",
-      "title": "Phát huy tiềm năng, lợi thế và vai trò dẫn dắt của Thủ đô Hà Nội trong lĩnh vực văn hóa, thể thao và du lịch - dbndhanoi.gov.vn",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNFE4R1NvT2tJTEZXTmtNeFBWZE1iLTdVeDdlejZDX3JtRzlGQnRDOWJsWUlReGg0djNYcGJaVFNGV0JHTGNIdW9UQ1l4TzJpUThQRzRveV81cG5EY29aenhad285Z3FLU09ob0lXZTNMcEhwZmpXZ1B1dkE0Q2YtdVJLZE55RTQ2TksyOEpoVjVIeWdwT3VnWmR0SzVTakg2V2QwbmhFcVU4ZmJ5bkJvaUM2MW16eTRjUkdDLXBKVl9FbHRxNk8yMFNZcmFUTUlRSDJiYmg1VQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNFE4R1NvT2tJTEZXTmtNeFBWZE1iLTdVeDdlejZDX3JtRzlGQnRDOWJsWUlReGg0djNYcGJaVFNGV0JHTGNIdW9UQ1l4TzJpUThQRzRveV81cG5EY29aenhad285Z3FLU09ob0lXZTNMcEhwZmpXZ1B1dkE0Q2YtdVJLZE55RTQ2TksyOEpoVjVIeWdwT3VnWmR0SzVTakg2V2QwbmhFcVU4ZmJ5bkJvaUM2MW16eTRjUkdDLXBKVl9FbHRxNk8yMFNZcmFUTUlRSDJiYmg1VQ?oc=5",
-      "publisher": "dbndhanoi.gov.vn",
-      "source_name": "dbndhanoi.gov.vn",
-      "published_at": "2026-12-14T13:45:00+00:00",
-      "description": "Phát huy tiềm năng, lợi thế và vai trò dẫn dắt của Thủ đô Hà Nội trong lĩnh vực văn hóa, thể thao và du lịch &nbsp;&nbsp; dbndhanoi.gov.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758289+00:00"
-    },
-    {
-      "id": "1dfeb6b86e306083aabc",
-      "title": "Việt Nam ký kết 23 hợp đồng giá trị hơn 1 tỷ USD tại Triển lãm Quốc phòng quốc tế 2026 - Báo Công Lý",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnYteGNKSk84SUg3SllSeGlINHQ4UVRwNkRoSU9aSi1QOWJQQnA2YTlORUZCNmZYb3FNMENXQzlIVTQ1UU1uM3VXMHQ5bWp4SXJyTWZJNUFHYUNtTVNUT3otVW5talA3VjJZVFRqM0ZRZDRkSkUtcTlDWExDd251M29JWGRjaVlJREUzWGhJTzF6MHZCN1ZYVEd3enRYVm9jY3V5bVZ3V091WFkxZ1B4UWZuSlpsa2VqMFlZ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnYteGNKSk84SUg3SllSeGlINHQ4UVRwNkRoSU9aSi1QOWJQQnA2YTlORUZCNmZYb3FNMENXQzlIVTQ1UU1uM3VXMHQ5bWp4SXJyTWZJNUFHYUNtTVNUT3otVW5talA3VjJZVFRqM0ZRZDRkSkUtcTlDWExDd251M29JWGRjaVlJREUzWGhJTzF6MHZCN1ZYVEd3enRYVm9jY3V5bVZ3V091WFkxZ1B4UWZuSlpsa2VqMFlZ?oc=5",
-      "publisher": "Báo Công Lý",
-      "source_name": "Báo Công Lý",
-      "published_at": "2026-12-14T13:10:00+00:00",
-      "description": "Việt Nam ký kết 23 hợp đồng giá trị hơn 1 tỷ USD tại Triển lãm Quốc phòng quốc tế 2026 &nbsp;&nbsp; Báo Công Lý",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.327531+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083288+00:00"
     },
     {
       "id": "fbff6a457ecbdd733c79",
@@ -1548,33 +1015,7 @@
       "description": "Khơi thông nguồn lực, phát huy lợi thế về văn hóa của Thủ đô &nbsp;&nbsp; chinhsachcuocsong.vnanet.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850004+00:00"
-    },
-    {
-      "id": "8537d462face54f92102",
-      "title": "Bộ VHTTDL và Hà Nội phối hợp phát triển văn hóa, thể thao, du lịch giai đoạn 2026-2030 - thanglong.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXy1Ta19ELUZ4M0JCX19OY0hRUXhaRGY0SGtpSFppVGxKcGdkQU5MU1ExdjhjeDltOEhybHhEWDlnbGlhNHZISHhRWjJKdTI1ZldOVEp3b1FxdHJ5MEJ4czlLdlpLZ21Ta0lUTTdrblJpOXllNXFuNG1UVVp4cF85UUVGY1VUWnE0TWgyV3o5aWw2OW1RTTZveUFYMXBjVUY4UEVpV29JakZlNnVYNW5HeG4wLUJPTER1MFp6amcyU21lTzV3T291VHR1V3lpdjd5bHh3?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXy1Ta19ELUZ4M0JCX19OY0hRUXhaRGY0SGtpSFppVGxKcGdkQU5MU1ExdjhjeDltOEhybHhEWDlnbGlhNHZISHhRWjJKdTI1ZldOVEp3b1FxdHJ5MEJ4czlLdlpLZ21Ta0lUTTdrblJpOXllNXFuNG1UVVp4cF85UUVGY1VUWnE0TWgyV3o5aWw2OW1RTTZveUFYMXBjVUY4UEVpV29JakZlNnVYNW5HeG4wLUJPTER1MFp6amcyU21lTzV3T291VHR1V3lpdjd5bHh3?oc=5",
-      "publisher": "thanglong.chinhphu.vn",
-      "source_name": "thanglong.chinhphu.vn",
-      "published_at": "2026-12-14T12:56:00+00:00",
-      "description": "Bộ VHTTDL và Hà Nội phối hợp phát triển văn hóa, thể thao, du lịch giai đoạn 2026-2030 &nbsp;&nbsp; thanglong.chinhphu.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758387+00:00"
-    },
-    {
-      "id": "a5ea53de2deb32964933",
-      "title": "Thúc đẩy phối hợp, tạo đột phát trong phát triển Văn hóa, Thể thao và Du lịch - Cục Thể thao Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHpwQkFvTGZ2SXdmdk5XNU9GT0ptcTFJQlltV0ZpTUxmczFjYTJyckdLNnRGOUJ1cHVEc0dsdlNhMk96dXROdXBRV2o2MzBJdWhhejI0YkttOElIbUxSVy1ha3VWNWpCUlVsbFVLa0NYRVpfbWlOb0xpYUJDRjI3a1lod2V3OVNPTC02TW1vQkUxd3RsTWczczVBWHhrZFpZSF80dzRMWVhNLUxXYzlYNEF5cl9WTUM5V1E1ck5KbDZxTHY4MG5Qbl8tMGh3Tlhta2h6YmN6XzNhUnc?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHpwQkFvTGZ2SXdmdk5XNU9GT0ptcTFJQlltV0ZpTUxmczFjYTJyckdLNnRGOUJ1cHVEc0dsdlNhMk96dXROdXBRV2o2MzBJdWhhejI0YkttOElIbUxSVy1ha3VWNWpCUlVsbFVLa0NYRVpfbWlOb0xpYUJDRjI3a1lod2V3OVNPTC02TW1vQkUxd3RsTWczczVBWHhrZFpZSF80dzRMWVhNLUxXYzlYNEF5cl9WTUM5V1E1ck5KbDZxTHY4MG5Qbl8tMGh3Tlhta2h6YmN6XzNhUnc?oc=5",
-      "publisher": "Cục Thể thao Việt Nam",
-      "source_name": "Cục Thể thao Việt Nam",
-      "published_at": "2026-12-14T12:31:00+00:00",
-      "description": "Thúc đẩy phối hợp, tạo đột phát trong phát triển Văn hóa, Thể thao và Du lịch &nbsp;&nbsp; Cục Thể thao Việt Nam",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.758986+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479242+00:00"
     },
     {
       "id": "851cee3d95c0af481153",
@@ -1587,7 +1028,7 @@
       "description": "Xây dựng Hà Nội trở thành trung tâm sáng tạo, điểm đến sự kiện văn hoá - nghệ thuật &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757772+00:00"
+      "discovered_at": "2026-12-17T23:45:21.082587+00:00"
     },
     {
       "id": "516af7d3f035498f9e3f",
@@ -1600,20 +1041,7 @@
       "description": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 thành công tốt đẹp &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.326865+00:00"
-    },
-    {
-      "id": "34e2eb6b237560c8642f",
-      "title": "Hà Nội tổ chức nhiều hoạt động hướng về ngày 19/12 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZzVscHZJSTZJTUhYOWkyRTRPalBfWmx5SFViUW1OWGdhbzFoTXRRSUtIYlRYREJLSXk2NVhpV0g5d2ZCSlYzSnI3NGJUckpHYmE5UThZMDI2TFJ3NTFxejE4UHNHUGdpaEtFRFBNa29MWFJOdHVxTkZNX190QQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZzVscHZJSTZJTUhYOWkyRTRPalBfWmx5SFViUW1OWGdhbzFoTXRRSUtIYlRYREJLSXk2NVhpV0g5d2ZCSlYzSnI3NGJUckpHYmE5UThZMDI2TFJ3NTFxejE4UHNHUGdpaEtFRFBNa29MWFJOdHVxTkZNX190QQ?oc=5",
-      "publisher": "Vietnam.vn",
-      "source_name": "Vietnam.vn",
-      "published_at": "2026-12-14T10:57:34+00:00",
-      "description": "Hà Nội tổ chức nhiều hoạt động hướng về ngày 19/12 &nbsp;&nbsp; Vietnam.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759887+00:00"
+      "discovered_at": "2026-12-17T23:45:24.025932+00:00"
     },
     {
       "id": "1f29e0c49a75b74733c3",
@@ -1626,7 +1054,7 @@
       "description": "NSƯT Phương Nga: Mang niềm tự hào của người Hà Nội hát trong chương trình “Lũy hoa” &nbsp;&nbsp; Báo Hànộimới",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757421+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083766+00:00"
     },
     {
       "id": "2f3ce7ba4fd1ee740cda",
@@ -1639,7 +1067,7 @@
       "description": "Niềm tự hào người dân mang về từ Triển lãm Quốc phòng quốc tế Việt Nam 2026 &nbsp;&nbsp; Báo và Phát thanh Truyền hình Hà Nội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325046+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024400+00:00"
     },
     {
       "id": "0d15a46a924cd96f8154",
@@ -1652,7 +1080,7 @@
       "description": "Hà Nội tổ chức nhiều hoạt động ý nghĩa kỷ niệm 80 năm Ngày Toàn quốc kháng chiến &nbsp;&nbsp; baove.congly.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.757543+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084258+00:00"
     },
     {
       "id": "3f92e80245c4c7ddd07a",
@@ -1665,7 +1093,7 @@
       "description": "Hanoi Premium House 2026 trở lại với chuỗi hoạt động trải nghiệm và âm nhạc &nbsp;&nbsp; Báo Tuổi Trẻ",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184073+00:00"
+      "discovered_at": "2026-12-17T23:45:21.082426+00:00"
     },
     {
       "id": "ae0f35eb6994bb3c2ebd",
@@ -1678,7 +1106,7 @@
       "description": "Đến nhà sách không chỉ để mua sách &nbsp;&nbsp; Znews",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:14.524256+00:00"
+      "discovered_at": "2026-12-17T23:45:28.241522+00:00"
     },
     {
       "id": "15fc199b7130c50fa73b",
@@ -1691,7 +1119,7 @@
       "description": "Liên hoan Âm nhạc Cổ điển Quốc tế Hà Nội 2026 hội tụ nhiều nghệ sỹ danh tiếng &nbsp;&nbsp; Vietnam+ (VietnamPlus)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184259+00:00"
+      "discovered_at": "2026-12-17T23:45:21.082542+00:00"
     },
     {
       "id": "457ab1c91fa578a831c6",
@@ -1704,20 +1132,7 @@
       "description": "Kinh tế tầm thấp: Động lực tăng trưởng mới của Hà Nội &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.185980+00:00"
-    },
-    {
-      "id": "0f246f1b94a0a5cef15a",
-      "title": "“Lũy hoa - Sống mãi với Thủ đô”: Đêm nghệ thuật tri ân 80 năm Toàn quốc kháng chiến dưới chân Cột cờ Hà Nội - thethaovanhoa.vn",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbjgyNmJ4enNQV3JRZWx1QnNKSGdFMWRDMENRYlg1cGRvZUhldTYwUEEyaE5ZMk1HelIta3ZEZVZiSjkwSUdjLVg2UmRjV2E2bkhNdWRFOFNTcVR3S3h1emx5eUhRX0Q3ZjVDT2RWaUxwSkozTE14amF5ek1TWG90UXo4VVBxZXE3cFhSMlBRcDNWRnRDSEdDeUthUF96Tko1ZEVWT1FXX0paams5ZVRtM0hkd3AyZkVqaDVUSEJkaGxNa0k3cGV4MGp4dlpsSUlxMXNkS0FGLXc4cXBMTGlfem84VQ?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbjgyNmJ4enNQV3JRZWx1QnNKSGdFMWRDMENRYlg1cGRvZUhldTYwUEEyaE5ZMk1HelIta3ZEZVZiSjkwSUdjLVg2UmRjV2E2bkhNdWRFOFNTcVR3S3h1emx5eUhRX0Q3ZjVDT2RWaUxwSkozTE14amF5ek1TWG90UXo4VVBxZXE3cFhSMlBRcDNWRnRDSEdDeUthUF96Tko1ZEVWT1FXX0paams5ZVRtM0hkd3AyZkVqaDVUSEJkaGxNa0k3cGV4MGp4dlpsSUlxMXNkS0FGLXc4cXBMTGlfem84VQ?oc=5",
-      "publisher": "thethaovanhoa.vn",
-      "source_name": "thethaovanhoa.vn",
-      "published_at": "2026-12-14T08:04:00+00:00",
-      "description": "“Lũy hoa - Sống mãi với Thủ đô”: Đêm nghệ thuật tri ân 80 năm Toàn quốc kháng chiến dưới chân Cột cờ Hà Nội &nbsp;&nbsp; thethaovanhoa.vn",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:08.759533+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084123+00:00"
     },
     {
       "id": "f97748cba5e54c0b0d5c",
@@ -1730,20 +1145,7 @@
       "description": "Sân Mỹ Đình lại kín lịch concert cuối tuần &nbsp;&nbsp; Báo Tiền Phong",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245133+00:00"
-    },
-    {
-      "id": "de818682d5a495f472f1",
-      "title": "Khi người dân nhập vai chiến sĩ tại Triển lãm Quốc phòng 2026 - HTV",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHFQeW5MemVoQ3RyOGMyZk5SSXN1WFlIVmNUU0hYTmFWZng0bzY1SV9qSHR1Q0ZZU3otTU1wQkdLaXVtdTBhczd4VXEtVWhmTEFiSDQtS3VoektnSlpmNFlrelhQc0lMbnB4ejUzalZFeGdOb1I5bU1pS3dhTHFoTWpCdjcwWE56dlZfNGZPcVo1Q3dvVzdKZ3lNS0ZwSDNn?oc=5",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHFQeW5MemVoQ3RyOGMyZk5SSXN1WFlIVmNUU0hYTmFWZng0bzY1SV9qSHR1Q0ZZU3otTU1wQkdLaXVtdTBhczd4VXEtVWhmTEFiSDQtS3VoektnSlpmNFlrelhQc0lMbnB4ejUzalZFeGdOb1I5bU1pS3dhTHFoTWpCdjcwWE56dlZfNGZPcVo1Q3dvVzdKZ3lNS0ZwSDNn?oc=5",
-      "publisher": "HTV",
-      "source_name": "HTV",
-      "published_at": "2026-12-14T08:03:00+00:00",
-      "description": "Khi người dân nhập vai chiến sĩ tại Triển lãm Quốc phòng 2026 &nbsp;&nbsp; HTV",
-      "category": "Khác",
-      "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.327627+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920235+00:00"
     },
     {
       "id": "2b32d10f471dc4a0a1f5",
@@ -1756,7 +1158,7 @@
       "description": "Lịch tổ chức các sự kiện Giáng sinh 2026 tại Hà Nội &nbsp;&nbsp; Bnews.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.849489+00:00"
+      "discovered_at": "2026-12-17T23:45:25.478887+00:00"
     },
     {
       "id": "1b007ded30fc78b0f9ca",
@@ -1769,7 +1171,7 @@
       "description": "Khơi dậy niềm tự hào Thăng Long – Hà Nội qua chương trình 'Lũy hoa – Sống mãi với Thủ đô' &nbsp;&nbsp; Sở hữu Trí tuệ và Sáng tạo",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186114+00:00"
+      "discovered_at": "2026-12-17T23:45:21.084226+00:00"
     },
     {
       "id": "144f459dada465d2ca4d",
@@ -1782,7 +1184,7 @@
       "description": "Bên trong triển lãm tranh Gustav Klimt tại Hà Nội &nbsp;&nbsp; Laodong.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325880+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024993+00:00"
     },
     {
       "id": "625f8b293846ad28c3ea",
@@ -1795,7 +1197,7 @@
       "description": "Những hình ảnh ấn tượng tại Triển lãm Quốc phòng quốc tế 2026 &nbsp;&nbsp; Báo Dân trí",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325013+00:00"
+      "discovered_at": "2026-12-17T23:45:24.024442+00:00"
     },
     {
       "id": "3c73306f3e8cf65eb672",
@@ -1808,7 +1210,7 @@
       "description": "Đắm chìm trong thế giới vàng son của Gustav Klimt cùng GPBank &nbsp;&nbsp; bvhttdl.gov.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.850618+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479724+00:00"
     },
     {
       "id": "8b9a36089970e1d69f25",
@@ -1821,7 +1223,7 @@
       "description": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 (10-13/12/2026) &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.326897+00:00"
+      "discovered_at": "2026-12-17T23:45:24.025909+00:00"
     },
     {
       "id": "f75a149fb3ca33660169",
@@ -1834,7 +1236,7 @@
       "description": "Tòa Phúc thẩm TANDTC tại Hà Nội: Quyết tâm khắc phục khó khăn, nâng cao chất lượng, hiệu quả xét xử phúc thẩm, phấn đấu hoàn thành và vượt các chỉ tiêu được giao &nbsp;&nbsp; tapchitoaan.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.185293+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083813+00:00"
     },
     {
       "id": "55f6223c03ffc7709ce5",
@@ -1847,7 +1249,7 @@
       "description": "Chợ Giáng sinh mang màu sắc văn hóa Đức ở Hà Nội &nbsp;&nbsp; Laodong.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.849878+00:00"
+      "discovered_at": "2026-12-17T23:45:25.479137+00:00"
     },
     {
       "id": "721201be0eecd622e81d",
@@ -1860,7 +1262,7 @@
       "description": "GPBank miễn phí vé tham quan triển lãm 54 tác phẩm của Gustav Klimt tại Hà Nội &nbsp;&nbsp; Báo Dân trí",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:11.851220+00:00"
+      "discovered_at": "2026-12-17T23:45:25.480008+00:00"
     },
     {
       "id": "41997bd7ede3437a5618",
@@ -1873,7 +1275,7 @@
       "description": "SpaceSpeakers kỷ niệm hành trình 15 năm với Kosmik Live Concert 2026: Homecoming tại Hà Nội &nbsp;&nbsp; Harper's Bazaar Vietnam",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245879+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920724+00:00"
     },
     {
       "id": "30950e61a3b1261ff370",
@@ -1886,7 +1288,7 @@
       "description": "170 ngày bứt phá của UPRIZE với concert Hiện Diện ở Hà Nội &nbsp;&nbsp; Esquire Vietnam",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.245945+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920745+00:00"
     },
     {
       "id": "e1ae2e683404c472d043",
@@ -1899,7 +1301,7 @@
       "description": "SOOBIN, Binz, Kimmese cùng dàn sao SpaceSpeakers khuấy động đêm nhạc 20.000 khán giả tại Hà Nội &nbsp;&nbsp; Gia đình & Xã hội",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246518+00:00"
+      "discovered_at": "2026-12-17T23:45:26.921193+00:00"
     },
     {
       "id": "537c60f3686c962bf90f",
@@ -1912,7 +1314,7 @@
       "description": "Triển lãm Quốc phòng 2026: Ký kết 23 hợp đồng trị giá hơn 1 tỷ USD &nbsp;&nbsp; Báo Dân trí",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:10.325803+00:00"
+      "discovered_at": "2026-12-17T23:45:24.025071+00:00"
     },
     {
       "id": "3a164325081c43b93ed9",
@@ -1925,7 +1327,7 @@
       "description": "SpaceSpeakers và cuộc trở về cảm xúc sau 15 năm tại KOSMIK LIVE CONCERT 2026 &nbsp;&nbsp; Esquire Vietnam",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:13.246194+00:00"
+      "discovered_at": "2026-12-17T23:45:26.920842+00:00"
     },
     {
       "id": "0e2f533d3f4380ef4da4",
@@ -1938,7 +1340,7 @@
       "description": "Hai nghệ sĩ Hàn Quốc được vây kín, muốn ăn phở Hà Nội &nbsp;&nbsp; CafeF",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.184999+00:00"
+      "discovered_at": "2026-12-17T23:45:21.083353+00:00"
     },
     {
       "id": "74be9f63f275dcf4c95d",
@@ -1951,9 +1353,609 @@
       "description": "Hai nghệ sĩ Hàn Quốc được vây kín, muốn ăn phở Hà Nội &nbsp;&nbsp; Kenh14.vn",
       "category": "Khác",
       "status": "candidate",
-      "discovered_at": "2026-12-17T20:22:07.186505+00:00"
+      "discovered_at": "2026-12-17T23:45:21.085027+00:00"
+    },
+    {
+      "id": "046da6b5c3c6c2d3ef41",
+      "title": "SOOBIN, Binz và dàn sao SpaceSpeakers tái hiện thanh xuân của hàng chục nghìn khán giả tại Hà Nội - Eva.vn",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR1hWNWZlZjNLSzdTbWE4dUhsM1dHeWE3TFpJWkc1Q2cwczV6eDVldnpCc1Y4X3VmV2FlV1VPMVRxQWtXUWdrSHNsY0pSeGZrVk5uTWRXajNqQlNoVmJST3FCQ3pQWnJaNnFDQzV2NlBfNE0zUU5fcXlVWFROMlpPSmdrbzhrVjg3UGhqdVJmclJFOGw4VGZlZ0ZYZVRMRGdDcjF0aVRkVmZoQXktTW1PeWhMQ0pGVkRleGNNT1diSVpDWnh0T0ZBSUQtc3AyZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR1hWNWZlZjNLSzdTbWE4dUhsM1dHeWE3TFpJWkc1Q2cwczV6eDVldnpCc1Y4X3VmV2FlV1VPMVRxQWtXUWdrSHNsY0pSeGZrVk5uTWRXajNqQlNoVmJST3FCQ3pQWnJaNnFDQzV2NlBfNE0zUU5fcXlVWFROMlpPSmdrbzhrVjg3UGhqdVJmclJFOGw4VGZlZ0ZYZVRMRGdDcjF0aVRkVmZoQXktTW1PeWhMQ0pGVkRleGNNT1diSVpDWnh0T0ZBSUQtc3AyZw?oc=5",
+      "publisher": "Eva.vn",
+      "source_name": "Eva.vn",
+      "published_at": "2026-12-14T02:37:00+00:00",
+      "description": "SOOBIN, Binz và dàn sao SpaceSpeakers tái hiện thanh xuân của hàng chục nghìn khán giả tại Hà Nội &nbsp;&nbsp; Eva.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921143+00:00"
+    },
+    {
+      "id": "ef270f96fe3597761c36",
+      "title": "Bài cuối: Hà Nội tỏa sáng trên bản đồ sáng tạo thế giới - Báo Hànộimới",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFZJNVB3cGJQXzYwamhBRTVaWDFLRl9ja05MS0JuYW1TRExmTWcxZ1lJcmpaZTJ0Qnd6bTJWaGpkYkY3QTBfMmlkU0dQeWk0Z0xEWHhYVHBhZ0lEMURMb216QUxXRDZNQldfNEs4YUp1bU5vTm8ySm91cUNsS2JMX3RTMURGSEFYQzctM0JFQ1k?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFZJNVB3cGJQXzYwamhBRTVaWDFLRl9ja05MS0JuYW1TRExmTWcxZ1lJcmpaZTJ0Qnd6bTJWaGpkYkY3QTBfMmlkU0dQeWk0Z0xEWHhYVHBhZ0lEMURMb216QUxXRDZNQldfNEs4YUp1bU5vTm8ySm91cUNsS2JMX3RTMURGSEFYQzctM0JFQ1k?oc=5",
+      "publisher": "Báo Hànộimới",
+      "source_name": "Báo Hànộimới",
+      "published_at": "2026-12-14T02:30:01+00:00",
+      "description": "Bài cuối: Hà Nội tỏa sáng trên bản đồ sáng tạo thế giới &nbsp;&nbsp; Báo Hànộimới",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.083011+00:00"
+    },
+    {
+      "id": "6d71f6c0f083d70d2c1b",
+      "title": "Hanoi Premium House 2026 trở lại với không gian thời thượng cùng chuỗi trải nghiệm độc đáo - Tạp chí Diễn đàn Doanh nghiệp",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2lkd1N4UlVrNjhEcmxBakFOUWg2NEZNdDR4UUVqZ0Y5LUllUkdlYXQ2YjNGSHZUQzUxVTZfcUZVazVFZ2ZLQ0NENUtkUC10bk8tdTFrLVBLcnV5cVZhaUlYSjc1UVA4ZHBmV3FSbm4yUkdCLWpnbndrZ2d4SWlOc3dibVVWMlY0WkNPOTI0MHE4cTdUMm5jU1lxT0dIUGNsbHdhZ0IxQWdERFc4U0NVbVlmdXRoNUIzNkZfMXJvY2JlOFp3d3g5dDBSVWhQOEU?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2lkd1N4UlVrNjhEcmxBakFOUWg2NEZNdDR4UUVqZ0Y5LUllUkdlYXQ2YjNGSHZUQzUxVTZfcUZVazVFZ2ZLQ0NENUtkUC10bk8tdTFrLVBLcnV5cVZhaUlYSjc1UVA4ZHBmV3FSbm4yUkdCLWpnbndrZ2d4SWlOc3dibVVWMlY0WkNPOTI0MHE4cTdUMm5jU1lxT0dIUGNsbHdhZ0IxQWdERFc4U0NVbVlmdXRoNUIzNkZfMXJvY2JlOFp3d3g5dDBSVWhQOEU?oc=5",
+      "publisher": "Tạp chí Diễn đàn Doanh nghiệp",
+      "source_name": "Tạp chí Diễn đàn Doanh nghiệp",
+      "published_at": "2026-12-14T02:30:01+00:00",
+      "description": "Hanoi Premium House 2026 trở lại với không gian thời thượng cùng chuỗi trải nghiệm độc đáo &nbsp;&nbsp; Tạp chí Diễn đàn Doanh nghiệp",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.083429+00:00"
+    },
+    {
+      "id": "c5c353d0e817fbd5e0d7",
+      "title": "Bộ Văn hóa, Thể thao và Du lịch và UBND TP. Hà Nội ký kết Kế hoạch phối hợp hành động giai đoạn 2026 - 2030 - Cục Du lịch Quốc gia Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zeEpjNnVqUVpUd0lYbEVtUDdRTlhNSHFLeHJxRF91aEFkWXZ4V3ZBOVJ6ZTJEN2prLVVxWnczWVpPNVlESENDanI3YkUxY2VRRGc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zeEpjNnVqUVpUd0lYbEVtUDdRTlhNSHFLeHJxRF91aEFkWXZ4V3ZBOVJ6ZTJEN2prLVVxWnczWVpPNVlESENDanI3YkUxY2VRRGc?oc=5",
+      "publisher": "Cục Du lịch Quốc gia Việt Nam",
+      "source_name": "Cục Du lịch Quốc gia Việt Nam",
+      "published_at": "2026-12-14T01:50:30+00:00",
+      "description": "Bộ Văn hóa, Thể thao và Du lịch và UBND TP. Hà Nội ký kết Kế hoạch phối hợp hành động giai đoạn 2026 - 2030 &nbsp;&nbsp; Cục Du lịch Quốc gia Việt Nam",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.083541+00:00"
+    },
+    {
+      "id": "1cb277b54d2bb5476e74",
+      "title": "Mở rộng không gian sáng tạo cho mỹ thuật ứng dụng - Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0hzTWpxTEtEQXBDZWxvMTR4QlRVOUVtRkdyVnlTTzVwd1g0TGhnaVJmS0JYZW1GN0xOQ1RBcHhoQ0hBQVdzbTRpLU9La0hOWUVhVlNCVWI1dmZsWjBVUm1fUEJ3M1dfdGNEV1J6OTB4Z2NYYmJLaUJxX09NeWkzMTJTbkxPQlkyWXo3LTd3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0hzTWpxTEtEQXBDZWxvMTR4QlRVOUVtRkdyVnlTTzVwd1g0TGhnaVJmS0JYZW1GN0xOQ1RBcHhoQ0hBQVdzbTRpLU9La0hOWUVhVlNCVWI1dmZsWjBVUm1fUEJ3M1dfdGNEV1J6OTB4Z2NYYmJLaUJxX09NeWkzMTJTbkxPQlkyWXo3LTd3?oc=5",
+      "publisher": "Báo Nhân Dân điện tử",
+      "source_name": "Báo Nhân Dân điện tử",
+      "published_at": "2026-12-14T01:00:06+00:00",
+      "description": "Mở rộng không gian sáng tạo cho mỹ thuật ứng dụng &nbsp;&nbsp; Báo Nhân Dân điện tử",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479561+00:00"
+    },
+    {
+      "id": "3272cfd18589948c70fc",
+      "title": "Hơn 1 tỷ USD được ký kết qua Triển lãm Quốc phòng quốc tế Việt Nam 2026 - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUNyVTl2VVFxYUJsWUVkYW1hb040WGJGaDBRTmcwOEhqN2FxaDQyakMwQ2RBX0JpcGpQSC1tWlpqd3RkTDdfSE1BS2FYSDhDOEpBQlYwbUUzY3YxTnNsS1RNTUp5My01Ml9NTEdtNks0dGNDZFRPbUpMQWE2TlVqUGVRX1lRSVJCWlZtN1kzM09FdHlkZ1lRMDZTXzZObnQ3MnRiRDBEenhERkllX05VZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUNyVTl2VVFxYUJsWUVkYW1hb040WGJGaDBRTmcwOEhqN2FxaDQyakMwQ2RBX0JpcGpQSC1tWlpqd3RkTDdfSE1BS2FYSDhDOEpBQlYwbUUzY3YxTnNsS1RNTUp5My01Ml9NTEdtNks0dGNDZFRPbUpMQWE2TlVqUGVRX1lRSVJCWlZtN1kzM09FdHlkZ1lRMDZTXzZObnQ3MnRiRDBEenhERkllX05VZw?oc=5",
+      "publisher": "CafeF",
+      "source_name": "CafeF",
+      "published_at": "2026-12-13T23:59:00+00:00",
+      "description": "Hơn 1 tỷ USD được ký kết qua Triển lãm Quốc phòng quốc tế Việt Nam 2026 &nbsp;&nbsp; CafeF",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026234+00:00"
+    },
+    {
+      "id": "e8a3c227400b421c7207",
+      "title": "[Video] Triển lãm Quốc phòng quốc tế Việt Nam 2026 đón gần 700.000 lượt khách - Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY21Db2VFRjlDOGlkVy1OVzMzWTV6TWFhaHB0MFhUVjl5QWpfY05KNVlfUTRYLVZWSVQyZVpuRmRmckRzZ3VNbFJVN3Qybm9qdWViaC1rdzJvcmdwYzJyU1Q3VzBOWWpxbXJEd1BHMFM3WFY3aUJsSmRvRHVrd3Z2R1lrX19vQkd2Vlg4WGpVMEZvcDItNUpQVTlONUtENDNQWEZKWlE4YmJaMlNhclpN?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY21Db2VFRjlDOGlkVy1OVzMzWTV6TWFhaHB0MFhUVjl5QWpfY05KNVlfUTRYLVZWSVQyZVpuRmRmckRzZ3VNbFJVN3Qybm9qdWViaC1rdzJvcmdwYzJyU1Q3VzBOWWpxbXJEd1BHMFM3WFY3aUJsSmRvRHVrd3Z2R1lrX19vQkd2Vlg4WGpVMEZvcDItNUpQVTlONUtENDNQWEZKWlE4YmJaMlNhclpN?oc=5",
+      "publisher": "Báo Nhân Dân điện tử",
+      "source_name": "Báo Nhân Dân điện tử",
+      "published_at": "2026-12-13T15:29:44+00:00",
+      "description": "[Video] Triển lãm Quốc phòng quốc tế Việt Nam 2026 đón gần 700.000 lượt khách &nbsp;&nbsp; Báo Nhân Dân điện tử",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025867+00:00"
+    },
+    {
+      "id": "2781718e4af8651c46ba",
+      "title": "KOSMIK Live Concert 2026 Hà Nội mở \"gia tài\" 15 năm toàn \"nhạc cổ đánh đổ dân chơi\" - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmRNNmdMNmNzNEt0R1ZYeFBudjJONHJiUVVPWFpwcG9VRFB6RmtEZW85M010NXBqRzNZUFhTam1SUkt5cjhGcWZXRlZKbFFDTVUtYm9WTUlhVHNVSk8xOWFrQjZnOVRaRWM2YXNRYlVhekJmNEVBSnozdTJOQ2xLZ3hUMjlxb2VJallmLVdHYWdWMnF3alhmb0tQNDhWREdvbVVTRw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmRNNmdMNmNzNEt0R1ZYeFBudjJONHJiUVVPWFpwcG9VRFB6RmtEZW85M010NXBqRzNZUFhTam1SUkt5cjhGcWZXRlZKbFFDTVUtYm9WTUlhVHNVSk8xOWFrQjZnOVRaRWM2YXNRYlVhekJmNEVBSnozdTJOQ2xLZ3hUMjlxb2VJallmLVdHYWdWMnF3alhmb0tQNDhWREdvbVVTRw?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-13T13:07:33+00:00",
+      "description": "KOSMIK Live Concert 2026 Hà Nội mở \"gia tài\" 15 năm toàn \"nhạc cổ đánh đổ dân chơi\" &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921257+00:00"
+    },
+    {
+      "id": "2c89a319921811ac44ff",
+      "title": "Gần 700.000 lượt khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026 - Báo Văn Hóa",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjFPTkNhUHhBbFZ6b2kzRFRVejdRcDRXTlpWRHhGc05JYkVRMHRUX01mZ3lWZ2hZNjdnc3lJMDI3QlcxQmo0d1ZMTDBMRjcyU3hoS0I4aTN6X3Z1NXVNZ01wWk44ZWptZ0FBS2pyVGZBRFpxa3dFOG1DZVJOUmc1SEF6Znl5REtqZGVsUHN5X254OGUtcVRMdzhIY3NWX2VTRmpr?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjFPTkNhUHhBbFZ6b2kzRFRVejdRcDRXTlpWRHhGc05JYkVRMHRUX01mZ3lWZ2hZNjdnc3lJMDI3QlcxQmo0d1ZMTDBMRjcyU3hoS0I4aTN6X3Z1NXVNZ01wWk44ZWptZ0FBS2pyVGZBRFpxa3dFOG1DZVJOUmc1SEF6Znl5REtqZGVsUHN5X254OGUtcVRMdzhIY3NWX2VTRmpr?oc=5",
+      "publisher": "Báo Văn Hóa",
+      "source_name": "Báo Văn Hóa",
+      "published_at": "2026-12-13T13:01:00+00:00",
+      "description": "Gần 700.000 lượt khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026 &nbsp;&nbsp; Báo Văn Hóa",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025680+00:00"
+    },
+    {
+      "id": "0e613a1042bb37fb1227",
+      "title": "Mở cửa thêm 2 tiếng Triển lãm Quốc phòng, sân bay Gia Lâm chật kín người tham quan - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVRQRkliVjRBTElXNHoyTGlUdEVmUDU4LTFMUW9RNllPZi0xTFc2bUZHYXJ6akNLLXVKVU1wWGpJOXlBNTNNbDRYSUt0cUF5TFM1YlZqWGR0eXVyeFJDUldpR1E3Q2Rfa3c1X2tIZ21IQjhBZl92ck9scEZMei01YXlkY0ROOHF6T0VDWEUwN0VjQmI1OTM4aHZ5aGtyLVJIaHB0TEpfeTZzOUJUNnBKc25XVU9UU3d0Z19J?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVRQRkliVjRBTElXNHoyTGlUdEVmUDU4LTFMUW9RNllPZi0xTFc2bUZHYXJ6akNLLXVKVU1wWGpJOXlBNTNNbDRYSUt0cUF5TFM1YlZqWGR0eXVyeFJDUldpR1E3Q2Rfa3c1X2tIZ21IQjhBZl92ck9scEZMei01YXlkY0ROOHF6T0VDWEUwN0VjQmI1OTM4aHZ5aGtyLVJIaHB0TEpfeTZzOUJUNnBKc25XVU9UU3d0Z19J?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T12:35:26+00:00",
+      "description": "Mở cửa thêm 2 tiếng Triển lãm Quốc phòng, sân bay Gia Lâm chật kín người tham quan &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.024511+00:00"
+    },
+    {
+      "id": "3fe1168b8067d0fc4443",
+      "title": "Biển người, biển xe đổ về Triển lãm Quốc phòng ngày cuối - Tin tức 24h",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2huazdOTThDZEFBcFA5c05FTkQ1bWg2X1ZLYnpSZk9reEY2RzFPY2FpVFRrSWlsQmE5NVpIa1pvMS1MbC10WDZFZU1PV2kteE5kWnZ1NzdFQXZZLVdVRmVJNXdWSV9CWC1rWXhYRzZRTjlpOW9yUzQtZlZweXRSOXpXMVZmWWhUenJkX1ctYTJ1eTFoTWd2d25ReEg1eklPdlRRUTJSM2MzaWVTLTJKbm1TR1A?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2huazdOTThDZEFBcFA5c05FTkQ1bWg2X1ZLYnpSZk9reEY2RzFPY2FpVFRrSWlsQmE5NVpIa1pvMS1MbC10WDZFZU1PV2kteE5kWnZ1NzdFQXZZLVdVRmVJNXdWSV9CWC1rWXhYRzZRTjlpOW9yUzQtZlZweXRSOXpXMVZmWWhUenJkX1ctYTJ1eTFoTWd2d25ReEg1eklPdlRRUTJSM2MzaWVTLTJKbm1TR1A?oc=5",
+      "publisher": "Tin tức 24h",
+      "source_name": "Tin tức 24h",
+      "published_at": "2026-12-13T11:30:00+00:00",
+      "description": "Biển người, biển xe đổ về Triển lãm Quốc phòng ngày cuối &nbsp;&nbsp; Tin tức 24h",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026166+00:00"
+    },
+    {
+      "id": "2a4301318c3aab7c969b",
+      "title": "Hội chợ Giáng sinh EU 2026: Mang sắc màu văn hóa châu Âu đến Hà Nội - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEJVT1NTRkQxS0VoN3JWT2oyYzh2bDR1dnFhTkdVUHdmblU5Vzd1S0h4RVduc1FtYXE3WmdNbEg0WXZsT3MtYWJRdjJkZVF6bjVHWnpwblFTczJkdHdpUC1EMU04WmdDZFYwUzdfVHhnOE9qblBWNmVoTHVEeURSQVVBdlc2NG9xbFA0X1hhQzc1SzBUYjM2b1VfdjFuNEpEb3lPQ1V5QVpCOHd2RzVtRkpoQnBiaXRsSUxv?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEJVT1NTRkQxS0VoN3JWT2oyYzh2bDR1dnFhTkdVUHdmblU5Vzd1S0h4RVduc1FtYXE3WmdNbEg0WXZsT3MtYWJRdjJkZVF6bjVHWnpwblFTczJkdHdpUC1EMU04WmdDZFYwUzdfVHhnOE9qblBWNmVoTHVEeURSQVVBdlc2NG9xbFA0X1hhQzc1SzBUYjM2b1VfdjFuNEpEb3lPQ1V5QVpCOHd2RzVtRkpoQnBiaXRsSUxv?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T10:53:47+00:00",
+      "description": "Hội chợ Giáng sinh EU 2026: Mang sắc màu văn hóa châu Âu đến Hà Nội &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479356+00:00"
+    },
+    {
+      "id": "f10117e20ea74168d03a",
+      "title": "Thưởng lãm nghệ thuật đa giác quan của danh họa Gustav Klimt tại Hà Nội - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFZYaEtWNlVvNE05STN6TldMMTJFc2RLdXgwbEpTbXBrQ19GQ2tzNmxjWWM4SzNNcWxEeDZNSVIwUk5xOGVZRmVNX1ZsMkpWaWFrRGVRWUVKVTRUUFltSGtacFc4U3FaZEg5NEZYd1N1S2o2TzVkbFRtRHNfSnJ6bkJOeV9xRHZXRGJ4R1UwTHp5OGZ5LTFZUTBKOEh4SHh6WE51TlBFQkUwX0toSHpOSGlfSXlXMjZGM0JwTQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFZYaEtWNlVvNE05STN6TldMMTJFc2RLdXgwbEpTbXBrQ19GQ2tzNmxjWWM4SzNNcWxEeDZNSVIwUk5xOGVZRmVNX1ZsMkpWaWFrRGVRWUVKVTRUUFltSGtacFc4U3FaZEg5NEZYd1N1S2o2TzVkbFRtRHNfSnJ6bkJOeV9xRHZXRGJ4R1UwTHp5OGZ5LTFZUTBKOEh4SHh6WE51TlBFQkUwX0toSHpOSGlfSXlXMjZGM0JwTQ?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T10:52:07+00:00",
+      "description": "Thưởng lãm nghệ thuật đa giác quan của danh họa Gustav Klimt tại Hà Nội &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479923+00:00"
+    },
+    {
+      "id": "2479b0225a54a7310707",
+      "title": "SpaceSpeakers bùng nổ với “Kosmik Live Concert 2026: Homecoming” tại Hà Nội - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRXRDX1pDQU5mQ3I5MHZsekhSNDk5YVRDd000OHppVzdmZVZxRF83YzFSMk5EV0MwYlFUeExLVnFHMWFEWFpDemZ4RDlqbGdBaVA0ZUFGeDl6bkVnR3RzSWhQdHVRbkl3azRleThSeWNBNGZCY0RwYVJQSkRSZlgzb3JzRWhoajBfV1hJWHJjOEFaNFpDZGVPUnFuSQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRXRDX1pDQU5mQ3I5MHZsekhSNDk5YVRDd000OHppVzdmZVZxRF83YzFSMk5EV0MwYlFUeExLVnFHMWFEWFpDemZ4RDlqbGdBaVA0ZUFGeDl6bkVnR3RzSWhQdHVRbkl3azRleThSeWNBNGZCY0RwYVJQSkRSZlgzb3JzRWhoajBfV1hJWHJjOEFaNFpDZGVPUnFuSQ?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-13T10:18:52+00:00",
+      "description": "SpaceSpeakers bùng nổ với “Kosmik Live Concert 2026: Homecoming” tại Hà Nội &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921072+00:00"
+    },
+    {
+      "id": "bddb7605a30c7b6bf4f8",
+      "title": "Triển lãm quốc phòng đón gần 700.000 lượt khách - VnExpress",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZEdjb0syR3FVTnFjS0ZNc2piVTRzNW9aRlhNLVFsMktvTWVLa1JCcllNM1BReUs2a3hQTHNwdjBha2RoV095Sld3alZnUGdYaXFldFFvdi1XQVQ3a1VyVHkwc3JZYU5UUW5XRHRIVm1TODBzU3ZKWGtaRzhzeUtOSUozVjAwaUh0U1E?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZEdjb0syR3FVTnFjS0ZNc2piVTRzNW9aRlhNLVFsMktvTWVLa1JCcllNM1BReUs2a3hQTHNwdjBha2RoV095Sld3alZnUGdYaXFldFFvdi1XQVQ3a1VyVHkwc3JZYU5UUW5XRHRIVm1TODBzU3ZKWGtaRzhzeUtOSUozVjAwaUh0U1E?oc=5",
+      "publisher": "VnExpress",
+      "source_name": "VnExpress",
+      "published_at": "2026-12-13T10:07:04+00:00",
+      "description": "Triển lãm quốc phòng đón gần 700.000 lượt khách &nbsp;&nbsp; VnExpress",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025090+00:00"
+    },
+    {
+      "id": "988bb9fdcfef8d39a2f8",
+      "title": "Khách tham quan đông nghịt ngày cuối mở cửa Triển lãm Quốc phòng - Tin tức 24h",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU95dWJjc0VoYVE0Vjd4UzdHcE5iRXVqUU1MWWpFc01ldlowcllrNVFPSkQzakRDTktiVnQxRnVHQ0g0WXFTVFFGN0g5NXRfY1hVYkpZdHVJVGlfYVZUSi1GRXBPN0RZcmRXYWI1VUszTHNRQ2pzc3g3SzZQT2ctSldFY2lfNlZLaVpPZ2NON3lPU3o4V3A3QXpHQ1ZLMVZPdUd4Q29HU3Rfd0YzaHc4WXpTR3k5QjkzQ0tLUml2cGk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUU95dWJjc0VoYVE0Vjd4UzdHcE5iRXVqUU1MWWpFc01ldlowcllrNVFPSkQzakRDTktiVnQxRnVHQ0g0WXFTVFFGN0g5NXRfY1hVYkpZdHVJVGlfYVZUSi1GRXBPN0RZcmRXYWI1VUszTHNRQ2pzc3g3SzZQT2ctSldFY2lfNlZLaVpPZ2NON3lPU3o4V3A3QXpHQ1ZLMVZPdUd4Q29HU3Rfd0YzaHc4WXpTR3k5QjkzQ0tLUml2cGk?oc=5",
+      "publisher": "Tin tức 24h",
+      "source_name": "Tin tức 24h",
+      "published_at": "2026-12-13T09:30:00+00:00",
+      "description": "Khách tham quan đông nghịt ngày cuối mở cửa Triển lãm Quốc phòng &nbsp;&nbsp; Tin tức 24h",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026342+00:00"
+    },
+    {
+      "id": "aff3a06dfdb3d78395bc",
+      "title": "Dòng người nối dài trong ngày cuối mở cửa Triển lãm Quốc phòng - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmFVNHQ0bXo2b1NqMEVlUW9ITEdQQXdLR3pRdDhpb2luQ1JZcmg1a0lMaHZ3Qnl0YzJtNnFTcnFDMWRmUTRISVpZMFpOMXdRb3VkRWVkaGQtLUljLWpWYzNhcjJsblNRZDcxa2w4YktPbnNzY2JKb0J4TVVPVEVEbktNdExPNWFkVk1pa0IyNVhIU0tzanpwTlVMUXkxNC1iekpv?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmFVNHQ0bXo2b1NqMEVlUW9ITEdQQXdLR3pRdDhpb2luQ1JZcmg1a0lMaHZ3Qnl0YzJtNnFTcnFDMWRmUTRISVpZMFpOMXdRb3VkRWVkaGQtLUljLWpWYzNhcjJsblNRZDcxa2w4YktPbnNzY2JKb0J4TVVPVEVEbktNdExPNWFkVk1pa0IyNVhIU0tzanpwTlVMUXkxNC1iekpv?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T09:29:29+00:00",
+      "description": "Dòng người nối dài trong ngày cuối mở cửa Triển lãm Quốc phòng &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.024598+00:00"
+    },
+    {
+      "id": "0056c74389c20a2ae9b7",
+      "title": "Dấu mốc 15 năm âm nhạc của SpaceSpeakers - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PVTZQcjJIOWFTR0hHQ0ktMEVCdjc2SEpwZVZOWmxIdWg1ZnRwZEtSSm1hanowcktPMUJfYW1mcWcwd2VKcUtTM0J1RUdBbFFmVmJ3ckN0MXQzTXFzQzRnbUswbWYxRTRpR2UxckJpMVo?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PVTZQcjJIOWFTR0hHQ0ktMEVCdjc2SEpwZVZOWmxIdWg1ZnRwZEtSSm1hanowcktPMUJfYW1mcWcwd2VKcUtTM0J1RUdBbFFmVmJ3ckN0MXQzTXFzQzRnbUswbWYxRTRpR2UxckJpMVo?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-13T08:58:43+00:00",
+      "description": "Dấu mốc 15 năm âm nhạc của SpaceSpeakers &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921014+00:00"
+    },
+    {
+      "id": "33b14a943c3b801bd252",
+      "title": "Kompa.ai: Top 10 sự kiện thương hiệu nổi bật tuần 7/12-13/12/2026 - Brands Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmhPYm9UeEpnbWgzQ2pEd2NFNnlFenZ6WXFKSktiSm52V2xGbkhYLVdQVDJPU1lVSGttZjBtYXRZQ0NNcklvVkNRNlNaVlI5cU5rdFRVSU4wM1BJUmR3RG1qRGpzdmptU25ZZVJlbFMwc0ROMVFKVXNDNklqMXVpSFJNOHZhNkE4QXBlT1VuVlhEdG9XTHA5X0l1SVJCcWx4MHBFWUxFdDZJZXBrMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmhPYm9UeEpnbWgzQ2pEd2NFNnlFenZ6WXFKSktiSm52V2xGbkhYLVdQVDJPU1lVSGttZjBtYXRZQ0NNcklvVkNRNlNaVlI5cU5rdFRVSU4wM1BJUmR3RG1qRGpzdmptU25ZZVJlbFMwc0ROMVFKVXNDNklqMXVpSFJNOHZhNkE4QXBlT1VuVlhEdG9XTHA5X0l1SVJCcWx4MHBFWUxFdDZJZXBrMmc?oc=5",
+      "publisher": "Brands Vietnam",
+      "source_name": "Brands Vietnam",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "description": "Kompa.ai: Top 10 sự kiện thương hiệu nổi bật tuần 7/12-13/12/2026 &nbsp;&nbsp; Brands Vietnam",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.083953+00:00"
+    },
+    {
+      "id": "ab0cc4effd987475108a",
+      "title": "Thời gian, địa điểm, chương trình TRIỂN LÃM QUỐC PHÒNG 2026 - xaydungchinhsach.chinhphu.vn",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZKS21jWldPM0pTeHBqYy1XZk1RdEVGZHFZQlRiRjAtZWZHaWdUWUpBTzE3OFc4M0FSVjBEMkxUMkFLYWZVUVY5WjI1OTVYN0t1M2h0b29xU2pucGxfNGpWZ0lwQUlEWkx1amNvM3lkWHAzSkxGM19Pd3N3TnIwLUx2cVhhNDBqTGY3Z1NvNTdmV3VsWTk2a2F0VXFRQVc0TEotQTU2UEkwXzE2WGVneFQ5NHVLTS1JV0Zwb1NoRQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZKS21jWldPM0pTeHBqYy1XZk1RdEVGZHFZQlRiRjAtZWZHaWdUWUpBTzE3OFc4M0FSVjBEMkxUMkFLYWZVUVY5WjI1OTVYN0t1M2h0b29xU2pucGxfNGpWZ0lwQUlEWkx1amNvM3lkWHAzSkxGM19Pd3N3TnIwLUx2cVhhNDBqTGY3Z1NvNTdmV3VsWTk2a2F0VXFRQVc0TEotQTU2UEkwXzE2WGVneFQ5NHVLTS1JV0Zwb1NoRQ?oc=5",
+      "publisher": "xaydungchinhsach.chinhphu.vn",
+      "source_name": "xaydungchinhsach.chinhphu.vn",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "description": "Thời gian, địa điểm, chương trình TRIỂN LÃM QUỐC PHÒNG 2026 &nbsp;&nbsp; xaydungchinhsach.chinhphu.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479375+00:00"
+    },
+    {
+      "id": "9ff9741f0a4aa9c7b86e",
+      "title": "Hội chợ Giáng sinh EU 2026: Hơn 8.000 khách cùng tận hưởng không khí lễ hội châu Âu - thanhnienviet.vn",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHEzUnFUaHJOdTdNQkJIcEhfMWxVc3drOGZtbGZnLUNMSFM3QmVCNGNsTU9wTzJ5cmt4a3MxamNWd2dqY2xNYmdXODlNN0ZCMWxvRVltVW9ENDZ2Ni0tQXhmVzdVM3RxYXFkYzdFV0VoOWc1VXEyN2VETklQcm5ENDVMLWg1d2otelA3YTJkNG9HQVJlZ2RTelI4QVZFelByQUdGNWl2NVpSR0p0RVU5UUc4Ymp2a252ZnVrZG9GaUdsaUR1SWlTSw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHEzUnFUaHJOdTdNQkJIcEhfMWxVc3drOGZtbGZnLUNMSFM3QmVCNGNsTU9wTzJ5cmt4a3MxamNWd2dqY2xNYmdXODlNN0ZCMWxvRVltVW9ENDZ2Ni0tQXhmVzdVM3RxYXFkYzdFV0VoOWc1VXEyN2VETklQcm5ENDVMLWg1d2otelA3YTJkNG9HQVJlZ2RTelI4QVZFelByQUdGNWl2NVpSR0p0RVU5UUc4Ymp2a252ZnVrZG9GaUdsaUR1SWlTSw?oc=5",
+      "publisher": "thanhnienviet.vn",
+      "source_name": "thanhnienviet.vn",
+      "published_at": "2026-12-13T07:55:00+00:00",
+      "description": "Hội chợ Giáng sinh EU 2026: Hơn 8.000 khách cùng tận hưởng không khí lễ hội châu Âu &nbsp;&nbsp; thanhnienviet.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479397+00:00"
+    },
+    {
+      "id": "051d714a0a238191639c",
+      "title": "Trải nghiệm Triển lãm Quốc phòng Quốc tế Việt Nam 2026, thêm tự hào sức mạnh quốc phòng - VOV Giao Thông",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1dDNDNtVmJzOWFrSE41aURsQWNYVDI3ZDZTQ1M3MGVMNXl2R2h1N014NUREOHZQQzg5VE9McEJ3UjJmN2p1Tk16QmVHODNvU2JobTdSOTNpSXcyRGQwVjlicm5jLWxNQklaaDFjbDd2TUo1ZlAwa2U5ajBHejRqNUpYNWhmRVh3bFB2U0tPV215cW9NdldralpQUVdld19ISEwtOVpTU3lqOUxmTG1fdGxIWllQUS1hWEJxMmhncWtDOTBNNkRjaG9nalQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1dDNDNtVmJzOWFrSE41aURsQWNYVDI3ZDZTQ1M3MGVMNXl2R2h1N014NUREOHZQQzg5VE9McEJ3UjJmN2p1Tk16QmVHODNvU2JobTdSOTNpSXcyRGQwVjlicm5jLWxNQklaaDFjbDd2TUo1ZlAwa2U5ajBHejRqNUpYNWhmRVh3bFB2U0tPV215cW9NdldralpQUVdld19ISEwtOVpTU3lqOUxmTG1fdGxIWllQUS1hWEJxMmhncWtDOTBNNkRjaG9nalQ?oc=5",
+      "publisher": "VOV Giao Thông",
+      "source_name": "VOV Giao Thông",
+      "published_at": "2026-12-13T07:41:00+00:00",
+      "description": "Trải nghiệm Triển lãm Quốc phòng Quốc tế Việt Nam 2026, thêm tự hào sức mạnh quốc phòng &nbsp;&nbsp; VOV Giao Thông",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025367+00:00"
+    },
+    {
+      "id": "e6c1838fd7613b80e587",
+      "title": "Ùn tắc giao thông tại các tuyến đường ra vào Triển lãm Quốc phòng - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkh6czhFOXdTNnN2MXBOdHFISkZkSUd4SzRsakFzeUQyUFZtX00zbEdnSEx4MWN0TnR2MTlVeVhFYzB0d1FuMU4taDlCWGtraUhBblZGOHpQWnF6Qjl6S3pQVWNLWUFkZGZTS0JncV9KWXJyRUx6OTR5bGc2LVVhWmxBdHRyY3dDc1RwSXdRVTdEbVNpQXRrMmY0NlRtZ1h4TUVYR1BR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkh6czhFOXdTNnN2MXBOdHFISkZkSUd4SzRsakFzeUQyUFZtX00zbEdnSEx4MWN0TnR2MTlVeVhFYzB0d1FuMU4taDlCWGtraUhBblZGOHpQWnF6Qjl6S3pQVWNLWUFkZGZTS0JncV9KWXJyRUx6OTR5bGc2LVVhWmxBdHRyY3dDc1RwSXdRVTdEbVNpQXRrMmY0NlRtZ1h4TUVYR1BR?oc=5",
+      "publisher": "Báo Tin tức và Dân tộc - TTXVN",
+      "source_name": "Báo Tin tức và Dân tộc - TTXVN",
+      "published_at": "2026-12-13T07:27:25+00:00",
+      "description": "Ùn tắc giao thông tại các tuyến đường ra vào Triển lãm Quốc phòng &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025412+00:00"
+    },
+    {
+      "id": "2a378d6bf4502234e4a4",
+      "title": "Mới 170 ngày ra mắt, 7 trai đẹp nhóm Uprize đã 'đốt cháy' khán giả Hà Nội - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzRGZzNKeW05NUs0NndnclJ4NlZhd3ZpWGdtZ1Q5bnNWQVdJZW5LUjUwWklpZzNTUXdMd2taRm5VQTVzZkpPZGFIbGFyY01Tb25NNkx6ZndnYTJxZlR1QTJzQ3h1bm5nUGdhMmJ1am5ycG1ySnBmd3dPVTFHWDJ3WjBNVElyZ0pfelBuX1Z0QXBXci1ZdVRDYQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzRGZzNKeW05NUs0NndnclJ4NlZhd3ZpWGdtZ1Q5bnNWQVdJZW5LUjUwWklpZzNTUXdMd2taRm5VQTVzZkpPZGFIbGFyY01Tb25NNkx6ZndnYTJxZlR1QTJzQ3h1bm5nUGdhMmJ1am5ycG1ySnBmd3dPVTFHWDJ3WjBNVElyZ0pfelBuX1Z0QXBXci1ZdVRDYQ?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-13T06:27:46+00:00",
+      "description": "Mới 170 ngày ra mắt, 7 trai đẹp nhóm Uprize đã 'đốt cháy' khán giả Hà Nội &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921425+00:00"
+    },
+    {
+      "id": "c0ea7c75357a5591a718",
+      "title": "CSGT Hà Nội tăng cường phân luồng phục vụ người dân đi xem Triển lãm Quốc phòng - VTV.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTB2R2tSSUU4aHM3c29KZmt5N280QTVFS0xhYmw0aUhjNjR3WUxFckpQakpIX2NHck5yV0xVaS1PNkRfdFU2TFJ4QXc5QXdUX0R1NGN5RFpfZ1BzUVo4dVlBN1hzbkNOUlRFeWVNSHdxR2FxNTh4VUtpamFfRU1TMEhDNkFXVHRaVFd2c0xSTVNEVHREd1NTNlNQR0pSMUJkSzUxRzRRUmxpTG55akktak1nM3BaLVhk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTB2R2tSSUU4aHM3c29KZmt5N280QTVFS0xhYmw0aUhjNjR3WUxFckpQakpIX2NHck5yV0xVaS1PNkRfdFU2TFJ4QXc5QXdUX0R1NGN5RFpfZ1BzUVo4dVlBN1hzbkNOUlRFeWVNSHdxR2FxNTh4VUtpamFfRU1TMEhDNkFXVHRaVFd2c0xSTVNEVHREd1NTNlNQR0pSMUJkSzUxRzRRUmxpTG55akktak1nM3BaLVhk?oc=5",
+      "publisher": "VTV.vn",
+      "source_name": "VTV.vn",
+      "published_at": "2026-12-13T05:30:00+00:00",
+      "description": "CSGT Hà Nội tăng cường phân luồng phục vụ người dân đi xem Triển lãm Quốc phòng &nbsp;&nbsp; VTV.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026388+00:00"
+    },
+    {
+      "id": "311a6eb14a68106150db",
+      "title": "Triển lãm Quốc phòng Quốc tế Việt Nam 2026: Khám phá loạt công nghệ mới cho giao thông tương lai - VOV Giao Thông",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXy1pbFVXX05lYnh0X3pZdWVJVzJsX2ZNaDNXSUxXd2hrLV9FdTdxY21QVFY0d3RpNVlGRC1HZE9jdlhzQWo5cVl0alpFNFJLY1ZycEk5ZWVKRVl5NG5wdGxNcGFfVjRjMHNYT2VOMDhkaUlzZm9KcU5FZTN6TUEwM1huY2tBU2Z3SGctZTdVWHdjVVVlSlg2MGJEbXVUckF3QXYtV3prMzVySXdlUGtJeGUtTkVHUkszM2ZzeDBQYXpQbnE5eGYzeUpya1FSb1RmZzFzUFBqN3Y?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXy1pbFVXX05lYnh0X3pZdWVJVzJsX2ZNaDNXSUxXd2hrLV9FdTdxY21QVFY0d3RpNVlGRC1HZE9jdlhzQWo5cVl0alpFNFJLY1ZycEk5ZWVKRVl5NG5wdGxNcGFfVjRjMHNYT2VOMDhkaUlzZm9KcU5FZTN6TUEwM1huY2tBU2Z3SGctZTdVWHdjVVVlSlg2MGJEbXVUckF3QXYtV3prMzVySXdlUGtJeGUtTkVHUkszM2ZzeDBQYXpQbnE5eGYzeUpya1FSb1RmZzFzUFBqN3Y?oc=5",
+      "publisher": "VOV Giao Thông",
+      "source_name": "VOV Giao Thông",
+      "published_at": "2026-12-13T04:50:00+00:00",
+      "description": "Triển lãm Quốc phòng Quốc tế Việt Nam 2026: Khám phá loạt công nghệ mới cho giao thông tương lai &nbsp;&nbsp; VOV Giao Thông",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.025487+00:00"
+    },
+    {
+      "id": "10423cb9603f5ab65101",
+      "title": "Đón mùa lễ hội “Huyền thoại Tỏa sáng Vượt Thời gian” tại Metropole Hà Nội - Vietnam Golf Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFZYRFJfMjA5OU1rd2RQVlJ5bjNQcjRpd3JXNmNjN2ZpOWstTXNtQjlJb1FpT1JtN3FON3dGQ0MyaVY1WDBfM2hOeEdWZTVGMThFVmw2ZW90V3VacFBVVVZueUpoY2x6M2ZibVh0ajFYMnhfcEtCSnBZZm5seVhOZXFHNElnNk5iYkdHNWhEUnl2NzJyd2drTlZkckhzR3NBeng4bDNCeW9hZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFZYRFJfMjA5OU1rd2RQVlJ5bjNQcjRpd3JXNmNjN2ZpOWstTXNtQjlJb1FpT1JtN3FON3dGQ0MyaVY1WDBfM2hOeEdWZTVGMThFVmw2ZW90V3VacFBVVVZueUpoY2x6M2ZibVh0ajFYMnhfcEtCSnBZZm5seVhOZXFHNElnNk5iYkdHNWhEUnl2NzJyd2drTlZkckhzR3NBeng4bDNCeW9hZw?oc=5",
+      "publisher": "Vietnam Golf Magazine",
+      "source_name": "Vietnam Golf Magazine",
+      "published_at": "2026-12-13T04:44:00+00:00",
+      "description": "Đón mùa lễ hội “Huyền thoại Tỏa sáng Vượt Thời gian” tại Metropole Hà Nội &nbsp;&nbsp; Vietnam Golf Magazine",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479652+00:00"
+    },
+    {
+      "id": "b0ccf534283bfa9d9677",
+      "title": "Bay từ TP HCM ra Hà Nội, chờ ba tiếng trải nghiệm bắn súng tại Triển lãm Quốc phòng - Tin tức 24h",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzN4WG90QlhTOFNWQTd0RDg4VTZpcnZXMjhzU19ncnlqMFI1R0tZV2VuNDllNkFMWWhFajV6cndMNGtpeVh4UjJNNExSa3dBelRaalVCMnVYc1Q3eFJFRGZBR091Vlp6dEFLNVhsd09YN01lR1NfVGRSWWsyazYtU2xPai1mTHhoME1seEhwTjRBYnZ0R08zVW1tckVkb1IxU1hmY1VlSk9CR0REMmlfZkVvaHZrSGRzMXU2U2dyY0FiTG5UY0gtM0E0OWZMalFVMkdJYXNZNDA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzN4WG90QlhTOFNWQTd0RDg4VTZpcnZXMjhzU19ncnlqMFI1R0tZV2VuNDllNkFMWWhFajV6cndMNGtpeVh4UjJNNExSa3dBelRaalVCMnVYc1Q3eFJFRGZBR091Vlp6dEFLNVhsd09YN01lR1NfVGRSWWsyazYtU2xPai1mTHhoME1seEhwTjRBYnZ0R08zVW1tckVkb1IxU1hmY1VlSk9CR0REMmlfZkVvaHZrSGRzMXU2U2dyY0FiTG5UY0gtM0E0OWZMalFVMkdJYXNZNDA?oc=5",
+      "publisher": "Tin tức 24h",
+      "source_name": "Tin tức 24h",
+      "published_at": "2026-12-13T04:33:00+00:00",
+      "description": "Bay từ TP HCM ra Hà Nội, chờ ba tiếng trải nghiệm bắn súng tại Triển lãm Quốc phòng &nbsp;&nbsp; Tin tức 24h",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.024952+00:00"
+    },
+    {
+      "id": "917e0cdb3bbbbf87e99b",
+      "title": "Sôi động không gian giao lưu “Ngày Tango Argentina tại Hà Nội” - bvhttdl.gov.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVnhXWmM1QjB4WmVSbEVoMDlNdU02c3ItTnNpdFpNWG43TzA0Ync0cnlnX3R3TUZ0M19NZEFkX1ZaS05ONHJEd2VVLUhwX2dSWDlKVUYwc2NTd09weUNqZm1xamdac0k1UnNpT3NrX0J5Q2U3WEdiY182dkZtN0ZYYzkxUHloYWJBZnZ3YUx4dUxSTUpIVUFjZmNINnFHS1BKV1FseVpNODU?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVnhXWmM1QjB4WmVSbEVoMDlNdU02c3ItTnNpdFpNWG43TzA0Ync0cnlnX3R3TUZ0M19NZEFkX1ZaS05ONHJEd2VVLUhwX2dSWDlKVUYwc2NTd09weUNqZm1xamdac0k1UnNpT3NrX0J5Q2U3WEdiY182dkZtN0ZYYzkxUHloYWJBZnZ3YUx4dUxSTUpIVUFjZmNINnFHS1BKV1FseVpNODU?oc=5",
+      "publisher": "bvhttdl.gov.vn",
+      "source_name": "bvhttdl.gov.vn",
+      "published_at": "2026-12-13T04:11:22+00:00",
+      "description": "Sôi động không gian giao lưu “Ngày Tango Argentina tại Hà Nội” &nbsp;&nbsp; bvhttdl.gov.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.084051+00:00"
+    },
+    {
+      "id": "d51d52374d618c98e3e1",
+      "title": "Soobin, Rhymastic và SpaceSpeakers đưa 20.000 khán giả Hà Nội trở lại thanh xuân - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUw5Mi1hdXZjZERaSWNpQUVTTmg2cjd0ZDVzb1lLZzBJbEhHa2t0ZG95dkttTkg1Q3BFMHZWVHl6d05GaGZ5SWZhTUNvN0h6WE5BbFFISThoV0M3SFplZFhHM0Q4R2V1a0hrX3pOekxJeHdDTDFmdVF5VGhRVUpDejQtVnZtSUxZSWZfZ0tkcjI3bG1uYnBSdFd3dktpRHhKVmFlckQtMDNibU1Nd245QTZSREVhRVFNczBuQ0ppT21CWFdq?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRUw5Mi1hdXZjZERaSWNpQUVTTmg2cjd0ZDVzb1lLZzBJbEhHa2t0ZG95dkttTkg1Q3BFMHZWVHl6d05GaGZ5SWZhTUNvN0h6WE5BbFFISThoV0M3SFplZFhHM0Q4R2V1a0hrX3pOekxJeHdDTDFmdVF5VGhRVUpDejQtVnZtSUxZSWZfZ0tkcjI3bG1uYnBSdFd3dktpRHhKVmFlckQtMDNibU1Nd245QTZSREVhRVFNczBuQ0ppT21CWFdq?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T04:03:03+00:00",
+      "description": "Soobin, Rhymastic và SpaceSpeakers đưa 20.000 khán giả Hà Nội trở lại thanh xuân &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920420+00:00"
+    },
+    {
+      "id": "c3f1f2d68a71210a3e5a",
+      "title": "Concert 15 năm của SpaceSpeakers: “Bữa tiệc” thịnh soạn nhưng chưa đủ chiều lòng những vị khách cũ - Kenh14.vn",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3h6OHNyZ2dGZ3ZoZFJVZ2RKWm1NSGpEZW1IdGJ1MXJ6THNRci1HcmhUZE9leTlwdldJd3BsWWRLdm54MG5pY1RPYkNNNzhZejZsUUFRd250blRFWWtvcnVkTFpnOXg4NTIyMEViX1hfLWtfejdoYVlXUkkyNXRnT3F6Rk83UEJwM1lZOE1iaUZpXzlxVWh4UHI4UnN1VUtKVW00WGh5dkUxd1Rkd29SUHhMXzAxVmxkWVNMWWlMRWNEZGdFVTdpZ293RlVaM2pkZ1E?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3h6OHNyZ2dGZ3ZoZFJVZ2RKWm1NSGpEZW1IdGJ1MXJ6THNRci1HcmhUZE9leTlwdldJd3BsWWRLdm54MG5pY1RPYkNNNzhZejZsUUFRd250blRFWWtvcnVkTFpnOXg4NTIyMEViX1hfLWtfejdoYVlXUkkyNXRnT3F6Rk83UEJwM1lZOE1iaUZpXzlxVWh4UHI4UnN1VUtKVW00WGh5dkUxd1Rkd29SUHhMXzAxVmxkWVNMWWlMRWNEZGdFVTdpZ293RlVaM2pkZ1E?oc=5",
+      "publisher": "Kenh14.vn",
+      "source_name": "Kenh14.vn",
+      "published_at": "2026-12-13T03:30:00+00:00",
+      "description": "Concert 15 năm của SpaceSpeakers: “Bữa tiệc” thịnh soạn nhưng chưa đủ chiều lòng những vị khách cũ &nbsp;&nbsp; Kenh14.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.921525+00:00"
+    },
+    {
+      "id": "8fa5a90e609ece94ebb7",
+      "title": "Live concert KOSMIK 2026: SpaceSpeakers hội ngộ tại Hà Nội, viết tiếp hành trình 15 năm - Báo Công Lý",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnlRTXA3eC00TVFTejVNZHZsVHF2b0VvbGRWR0VQVlhEVFFrR1I2cWI1RDNVdnhDVzAtdFpCOHVLSXF2b0dwV184OUwyMVRWcTJtLXNrdjVvUGZ6UWFobWxZdkhKMnVHQktXdGZTOHJDeVJkYU8wSVRTRlppd2JiRXFoZG5ITHM3TzlrUHZvVG1SYnJ3OV90cGUzZGdvUVFlNHo4NzBiek5LSzVsc3dIS2tpTEtGdw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnlRTXA3eC00TVFTejVNZHZsVHF2b0VvbGRWR0VQVlhEVFFrR1I2cWI1RDNVdnhDVzAtdFpCOHVLSXF2b0dwV184OUwyMVRWcTJtLXNrdjVvUGZ6UWFobWxZdkhKMnVHQktXdGZTOHJDeVJkYU8wSVRTRlppd2JiRXFoZG5ITHM3TzlrUHZvVG1SYnJ3OV90cGUzZGdvUVFlNHo4NzBiek5LSzVsc3dIS2tpTEtGdw?oc=5",
+      "publisher": "Báo Công Lý",
+      "source_name": "Báo Công Lý",
+      "published_at": "2026-12-13T02:52:01+00:00",
+      "description": "Live concert KOSMIK 2026: SpaceSpeakers hội ngộ tại Hà Nội, viết tiếp hành trình 15 năm &nbsp;&nbsp; Báo Công Lý",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920801+00:00"
+    },
+    {
+      "id": "d5790d6afadfe4f8df06",
+      "title": "Bài 4: Mở lối cho thế hệ sáng tạo trẻ - Báo Hànộimới",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SNmJDVW5NRmZJcU5qQ1VOUXFqbGg2NXM0aEhZT2oxSzBXcnBXMUNnN3IzYUR3WUh1OGxMSE13T2FmVk9PT3FGa1huRjJTRDJuQ2pMR214UlU5VjZRZjJMVWxqNFREdG1leGdkMGNfNFFQUkJfVGlndw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SNmJDVW5NRmZJcU5qQ1VOUXFqbGg2NXM0aEhZT2oxSzBXcnBXMUNnN3IzYUR3WUh1OGxMSE13T2FmVk9PT3FGa1huRjJTRDJuQ2pMR214UlU5VjZRZjJMVWxqNFREdG1leGdkMGNfNFFQUkJfVGlndw?oc=5",
+      "publisher": "Báo Hànộimới",
+      "source_name": "Báo Hànộimới",
+      "published_at": "2026-12-13T02:30:01+00:00",
+      "description": "Bài 4: Mở lối cho thế hệ sáng tạo trẻ &nbsp;&nbsp; Báo Hànộimới",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479538+00:00"
+    },
+    {
+      "id": "a2af17bb22449d6a3c78",
+      "title": "Giám đốc âm nhạc Anh trai say hi nói về tin rạn nứt với SpaceSpeakers ở concert Hà Nội - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWJvaW1FVDBvVTBpT3pzM2FCNVZaQjd1eDRmU0lHSEpRWDNDa0NXWWMxeHk4eWZGVkZPc2ZGRlVRNmNBVFBLLWFIZXRTU1dXclZpcThIbzZyMVNYR3R2RmtfUHByMDNCbzJ3RXJCbnFpVVFRbWNFZnp0OVRWTDdUclpQRG5CZ1Bmb3YwUWtLRWQyM3pDUEh3NC1JdEl3SGVjZWo1N05VdmVYMV9KcW5WMGh6Qk9PeFM0ZzJKaFlZNmVZNlE2M0ctZlYzb2VISTQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdWJvaW1FVDBvVTBpT3pzM2FCNVZaQjd1eDRmU0lHSEpRWDNDa0NXWWMxeHk4eWZGVkZPc2ZGRlVRNmNBVFBLLWFIZXRTU1dXclZpcThIbzZyMVNYR3R2RmtfUHByMDNCbzJ3RXJCbnFpVVFRbWNFZnp0OVRWTDdUclpQRG5CZ1Bmb3YwUWtLRWQyM3pDUEh3NC1JdEl3SGVjZWo1N05VdmVYMV9KcW5WMGh6Qk9PeFM0ZzJKaFlZNmVZNlE2M0ctZlYzb2VISTQ?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T01:58:24+00:00",
+      "description": "Giám đốc âm nhạc Anh trai say hi nói về tin rạn nứt với SpaceSpeakers ở concert Hà Nội &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920212+00:00"
+    },
+    {
+      "id": "306de13eb5f39fb53acb",
+      "title": "Hà Nội ra mắt Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo HANSTIF - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVTI3SGo3Z2lUWHROOS1FbTc4TGU4NGFnTWJ4OHlKNGlUNjNvQjVwTnRDS21QcXQwRVZOV0RMTmRkWkUwT2Q5aHlPWmIyWnhwT3hIZ0M3RHBZM3NLMm1HSDB0clNMWlVMeUNTU1NrV3dTRXNEQ2RuUy13OTdLX3QtY1pVYTg5OUJfZjhOcTJ4ZWlOaGJQTUtoaW9oZkRFU0Y1R1FmbEFicGVYcVYyeXpzd1hXOGRDQzA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVTI3SGo3Z2lUWHROOS1FbTc4TGU4NGFnTWJ4OHlKNGlUNjNvQjVwTnRDS21QcXQwRVZOV0RMTmRkWkUwT2Q5aHlPWmIyWnhwT3hIZ0M3RHBZM3NLMm1HSDB0clNMWlVMeUNTU1NrV3dTRXNEQ2RuUy13OTdLX3QtY1pVYTg5OUJfZjhOcTJ4ZWlOaGJQTUtoaW9oZkRFU0Y1R1FmbEFicGVYcVYyeXpzd1hXOGRDQzA?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T01:56:13+00:00",
+      "description": "Hà Nội ra mắt Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo HANSTIF &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.084711+00:00"
+    },
+    {
+      "id": "7552bf1e69ba7706488a",
+      "title": "Đêm nhạc KOSMIK: Nhạc điện tử bùng nổ trên sân khấu mang dáng hình Hà Nội xưa - Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUZwV3dCOW1kZlM5ZlFKWmZPUzhjMTZ4SERkWTlHMGtENXVhQ3R1RjJndlpwemVEMk5ObzlyN2xHbHp6UGtfSWpZN2YzN29SYmZoaTQ3b3VJS1AwRW4tTE1scWxFajRqZktEX0JWdUhKZWdSQzRXSFVoYWxyaTlnMFEwcnVSakZvTXh4TGtyb2xiWThNQXplOTZQMmlqMVlFNWNqMU1ZRndtaXQyYzVHSmRzV0Z0ZmZqTjdF?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUZwV3dCOW1kZlM5ZlFKWmZPUzhjMTZ4SERkWTlHMGtENXVhQ3R1RjJndlpwemVEMk5ObzlyN2xHbHp6UGtfSWpZN2YzN29SYmZoaTQ3b3VJS1AwRW4tTE1scWxFajRqZktEX0JWdUhKZWdSQzRXSFVoYWxyaTlnMFEwcnVSakZvTXh4TGtyb2xiWThNQXplOTZQMmlqMVlFNWNqMU1ZRndtaXQyYzVHSmRzV0Z0ZmZqTjdF?oc=5",
+      "publisher": "Vietnam+ (VietnamPlus)",
+      "source_name": "Vietnam+ (VietnamPlus)",
+      "published_at": "2026-12-13T01:19:01+00:00",
+      "description": "Đêm nhạc KOSMIK: Nhạc điện tử bùng nổ trên sân khấu mang dáng hình Hà Nội xưa &nbsp;&nbsp; Vietnam+ (VietnamPlus)",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920260+00:00"
+    },
+    {
+      "id": "cd9cc2c51883cc8af7e4",
+      "title": "TP Hồ Chí Minh: Đông đảo du khách khám phá hương vị phở ba miền - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktobnpmWHhXcm5zTkpZaGJ2LXlWaFhINHNpbUpzUlVmMFJvb29CSWpPSXFuNWRidkM4UHJCWFlFcnZfT1JTc1JPOS10M3FENkZJYUk0RDZiZDdhX2l4dUhidmJTWURaOWFUTG0xcEpWeWJsWXltZzNhSnQ4SUNkNEh6SFNWbWtVeEsxMkZGWVNjdDBPWTgwNTFSTHBUM05YM0E?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYktobnpmWHhXcm5zTkpZaGJ2LXlWaFhINHNpbUpzUlVmMFJvb29CSWpPSXFuNWRidkM4UHJCWFlFcnZfT1JTc1JPOS10M3FENkZJYUk0RDZiZDdhX2l4dUhidmJTWURaOWFUTG0xcEpWeWJsWXltZzNhSnQ4SUNkNEh6SFNWbWtVeEsxMkZGWVNjdDBPWTgwNTFSTHBUM05YM0E?oc=5",
+      "publisher": "Báo Tin tức và Dân tộc - TTXVN",
+      "source_name": "Báo Tin tức và Dân tộc - TTXVN",
+      "published_at": "2026-12-13T00:46:46+00:00",
+      "description": "TP Hồ Chí Minh: Đông đảo du khách khám phá hương vị phở ba miền &nbsp;&nbsp; Báo Tin tức và Dân tộc - TTXVN",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479290+00:00"
+    },
+    {
+      "id": "ace5b8465131ab607bb8",
+      "title": "SOOBIN vỡ òa trước biển người 20.000 khán giả tại Live Concert KOSMIK 2026: \"Năng lượng của mọi người dành cho SpaceSpeakers quá tuyệt vời!\" - Yeah1 News",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVFJZFNCR0JkU0RzVDJNX3FWVHRiVGg5OGppT0VrT0hCVms3SE94RUJzTktfMTBHR1V2T09NekU1cTN0dXRzdkltRUNqMHlSWlY3Vm5Fend3NGlhazUtcC02ZDJ5REk3TmlJbzdEX1d5b2Z1Y0xBVmlyQUMyeWNHbGhYVDlwTzNEc29nUmpBbjBwejVncFFrVUNtd1A5akFrNDViUmNWUzhwMlpfT1RQU3pQZ2JYQm04MXVtVTlwQldMU3VjUm5DcGtBelpUeDRnaExib0JyclZzUWlPdHA2c1lmTWFpOUxka3cxUTFGNzE3LWo3MG1NeDZ5UWg?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWVFJZFNCR0JkU0RzVDJNX3FWVHRiVGg5OGppT0VrT0hCVms3SE94RUJzTktfMTBHR1V2T09NekU1cTN0dXRzdkltRUNqMHlSWlY3Vm5Fend3NGlhazUtcC02ZDJ5REk3TmlJbzdEX1d5b2Z1Y0xBVmlyQUMyeWNHbGhYVDlwTzNEc29nUmpBbjBwejVncFFrVUNtd1A5akFrNDViUmNWUzhwMlpfT1RQU3pQZ2JYQm04MXVtVTlwQldMU3VjUm5DcGtBelpUeDRnaExib0JyclZzUWlPdHA2c1lmTWFpOUxka3cxUTFGNzE3LWo3MG1NeDZ5UWg?oc=5",
+      "publisher": "Yeah1 News",
+      "source_name": "Yeah1 News",
+      "published_at": "2026-12-13T00:44:45+00:00",
+      "description": "SOOBIN vỡ òa trước biển người 20.000 khán giả tại Live Concert KOSMIK 2026: \"Năng lượng của mọi người dành cho SpaceSpeakers quá tuyệt vời!\" &nbsp;&nbsp; Yeah1 News",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920932+00:00"
+    },
+    {
+      "id": "a5e4ad86a2549dd67373",
+      "title": "Hội chợ Giáng sinh EU 2026 mang sắc màu châu Âu đến Hà Nội - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTM3c1ZNSEx5eW5qU0dNSTEtTkxGdTFfLVd0eHNPS3FvZDE1dzBUVlNtMFBxQ1piMG5XelNrS3RaUnJJRURza0k0SFo0cXo2S2hXR2dSVzMwVmxwaEFCTVQtMzQ3SVhkRHdVb3N2UWF5NnR6Qk1IVjFTUlZRSHBOdnZtQnJmcU1x?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTM3c1ZNSEx5eW5qU0dNSTEtTkxGdTFfLVd0eHNPS3FvZDE1dzBUVlNtMFBxQ1piMG5XelNrS3RaUnJJRURza0k0SFo0cXo2S2hXR2dSVzMwVmxwaEFCTVQtMzQ3SVhkRHdVb3N2UWF5NnR6Qk1IVjFTUlZRSHBOdnZtQnJmcU1x?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-13T00:36:45+00:00",
+      "description": "Hội chợ Giáng sinh EU 2026 mang sắc màu châu Âu đến Hà Nội &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.480107+00:00"
+    },
+    {
+      "id": "e161954e02d6bfaa2164",
+      "title": "Hà Nội thúc đẩy hệ sinh thái đổi mới sáng tạo bằng các nền tảng mới - dangcongsan.vn",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPblc5YkNMYmx3a2RJMUw0c01vSE44OHNTdXRuRUlnb21kdWIxajhwVnRRcGdHVFlfX1BBNnY2ZWtPT1djZWxrcHQyZFZlLU9waXBTa09TQ3dPX3VwUVJad3lpV0g3TU93UE5sdTBpdTJkY2R2RThUZkRSZ2NGUlNranpIbW1tVUVwS3VWUVlJNDJYR1pONklPelA4MXhHY3M0MC1hdEd0NnBQOGR3a1puUHFNb24xWE82bXAyeVVUMGdJWUFoallXR3NRWQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPblc5YkNMYmx3a2RJMUw0c01vSE44OHNTdXRuRUlnb21kdWIxajhwVnRRcGdHVFlfX1BBNnY2ZWtPT1djZWxrcHQyZFZlLU9waXBTa09TQ3dPX3VwUVJad3lpV0g3TU93UE5sdTBpdTJkY2R2RThUZkRSZ2NGUlNranpIbW1tVUVwS3VWUVlJNDJYR1pONklPelA4MXhHY3M0MC1hdEd0NnBQOGR3a1puUHFNb24xWE82bXAyeVVUMGdJWUFoallXR3NRWQ?oc=5",
+      "publisher": "dangcongsan.vn",
+      "source_name": "dangcongsan.vn",
+      "published_at": "2026-12-13T00:05:37+00:00",
+      "description": "Hà Nội thúc đẩy hệ sinh thái đổi mới sáng tạo bằng các nền tảng mới &nbsp;&nbsp; dangcongsan.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:21.083696+00:00"
+    },
+    {
+      "id": "8f6329c2d3681132fe97",
+      "title": "Đa dạng mẫu mã cây tùng Noel mini tại Hà Nội - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkpWaV96YURNVnRnZG5tZGk0S252eXRxczNCNkQtcWxEMTMwelNMejNldmpUN0VEdmVzZ0ZOTy1oOHJZNUZETmFCeUJlT1hWQ21GYnpNWlNKNGQ3MEgyc0J6T19qZHp1cUtPYlEycVBxeUhsLThJN1EyaTlzUnVsQTRyQ2pqbURaRkJfWWlWbV9uYzg?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkpWaV96YURNVnRnZG5tZGk0S252eXRxczNCNkQtcWxEMTMwelNMejNldmpUN0VEdmVzZ0ZOTy1oOHJZNUZETmFCeUJlT1hWQ21GYnpNWlNKNGQ3MEgyc0J6T19qZHp1cUtPYlEycVBxeUhsLThJN1EyaTlzUnVsQTRyQ2pqbURaRkJfWWlWbV9uYzg?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "description": "Đa dạng mẫu mã cây tùng Noel mini tại Hà Nội &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:28.241475+00:00"
+    },
+    {
+      "id": "732b546b04b8e3fd6930",
+      "title": "Live Concert KOSMIK 2026: Hà Nội vỡ òa trong cuộc hội ngộ 15 năm của SpaceSpeakers - L'Officiel VIETNAM",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXhKVkpybU1iOTVlOTRZX2J0cGFDZmpJYl9wS2dJYzJpTlItcmhyUmpPWUJWZEljZV9USHgzTkk0MlZjcXhzRWNPa3lFaTcyb3V6bV8wai1adkxaeWJlVS1kYVowNjBKb0Zwa1VpS3ZZeDhVTm5DQjR4X3oxUkNLcDZrTklrZDRReWh6Mzd1Q0FBVS1Iek1ad3N4Q0V3dXhzLWJxOG5zU2dqRWRiQ1M5X1pPZVlJaWFfR2daaUtiREpyVm83QlZHMw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXhKVkpybU1iOTVlOTRZX2J0cGFDZmpJYl9wS2dJYzJpTlItcmhyUmpPWUJWZEljZV9USHgzTkk0MlZjcXhzRWNPa3lFaTcyb3V6bV8wai1adkxaeWJlVS1kYVowNjBKb0Zwa1VpS3ZZeDhVTm5DQjR4X3oxUkNLcDZrTklrZDRReWh6Mzd1Q0FBVS1Iek1ad3N4Q0V3dXhzLWJxOG5zU2dqRWRiQ1M5X1pPZVlJaWFfR2daaUtiREpyVm83QlZHMw?oc=5",
+      "publisher": "L'Officiel VIETNAM",
+      "source_name": "L'Officiel VIETNAM",
+      "published_at": "2026-12-12T22:01:35+00:00",
+      "description": "Live Concert KOSMIK 2026: Hà Nội vỡ òa trong cuộc hội ngộ 15 năm của SpaceSpeakers &nbsp;&nbsp; L'Officiel VIETNAM",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:26.920614+00:00"
+    },
+    {
+      "id": "a746313dcdca4c7681e2",
+      "title": "Nông sản, thực phẩm Việt Nam hút khách tại Hội chợ Hàng tiêu dùng Hong Kong (Trung Quốc) lần thứ 60 - Thông tấn xã Việt Nam (TTXVN)",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNlMtbzVUWHhxZ0VGc1lteFBxMW94T2hVWnhvSDl0WWQwblJEWmowazhaRl9SbHV6bm1la2dTaEprc0d1cUJTNWZxZjRjYVNmazNhakxTTDRDLTA3YmlQSmdlcjQ1MXFlRjh5Uk1MVkhEMWs3bVBwRnhmTUJEWGRhbVJ1QmtTZm82R0prWkR5V3BfcFJ4NUxSZmtMSS15LUgtMFNJWVEtc2Z0M1dnbjFMX2hmUldjblFCVERSTVBNcnpBYkE1V3c3MGNyWFV0bWlWbTBNUUswcWhLb0JKc2ZtN0lSeVZJdzh4Sk1z?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNlMtbzVUWHhxZ0VGc1lteFBxMW94T2hVWnhvSDl0WWQwblJEWmowazhaRl9SbHV6bm1la2dTaEprc0d1cUJTNWZxZjRjYVNmazNhakxTTDRDLTA3YmlQSmdlcjQ1MXFlRjh5Uk1MVkhEMWs3bVBwRnhmTUJEWGRhbVJ1QmtTZm82R0prWkR5V3BfcFJ4NUxSZmtMSS15LUgtMFNJWVEtc2Z0M1dnbjFMX2hmUldjblFCVERSTVBNcnpBYkE1V3c3MGNyWFV0bWlWbTBNUUswcWhLb0JKc2ZtN0lSeVZJdzh4Sk1z?oc=5",
+      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
+      "source_name": "Thông tấn xã Việt Nam (TTXVN)",
+      "published_at": "2026-12-12T18:59:21+00:00",
+      "description": "Nông sản, thực phẩm Việt Nam hút khách tại Hội chợ Hàng tiêu dùng Hong Kong (Trung Quốc) lần thứ 60 &nbsp;&nbsp; Thông tấn xã Việt Nam (TTXVN)",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.479067+00:00"
+    },
+    {
+      "id": "c0eff8bbad8eb6d81d86",
+      "title": "Đón Giáng sinh châu Âu giữa lòng Hà Nội - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRUNjbWZKNmRIQ0EzdjRJUmh1eWxyQlhoVnFHSFlEUEFtNjROYTRIM3FFRzN2Si1SZFhKR2NDMDVidE9Za3BncEswRFVra2ZvMVdRUG9iZFQ3Yi1QRDNIdHVNdWl5UURVTnlnMjZrWQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRUNjbWZKNmRIQ0EzdjRJUmh1eWxyQlhoVnFHSFlEUEFtNjROYTRIM3FFRzN2Si1SZFhKR2NDMDVidE9Za3BncEswRFVra2ZvMVdRUG9iZFQ3Yi1QRDNIdHVNdWl5UURVTnlnMjZrWQ?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-12T17:15:11+00:00",
+      "description": "Đón Giáng sinh châu Âu giữa lòng Hà Nội &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:25.480088+00:00"
+    },
+    {
+      "id": "ac2d036b330c9c4010c1",
+      "title": "Nhiều sự kiện lớn cuối tuần, giao thông Hà Nội quá tải - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYW5kd0VHd01ZZ200NHN6TlpwUmx0VTR4bzEtSTczRWdvM0YyczduOWl6aF9TZE9PNFFsWkJ6clZkT2JxQ0EzOXFxaElwRHdnVjRCWWhvUm16MFE2TlBuRTZhckFqekhINDJPWC1GWlNKOVg3ZFV6bGhxMnVtNGVHbk9B?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYW5kd0VHd01ZZ200NHN6TlpwUmx0VTR4bzEtSTczRWdvM0YyczduOWl6aF9TZE9PNFFsWkJ6clZkT2JxQ0EzOXFxaElwRHdnVjRCWWhvUm16MFE2TlBuRTZhckFqekhINDJPWC1GWlNKOVg3ZFV6bGhxMnVtNGVHbk9B?oc=5",
+      "publisher": "Vietnam.vn",
+      "source_name": "Vietnam.vn",
+      "published_at": "2026-12-12T15:27:40+00:00",
+      "description": "Nhiều sự kiện lớn cuối tuần, giao thông Hà Nội quá tải &nbsp;&nbsp; Vietnam.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:28.241745+00:00"
+    },
+    {
+      "id": "56a8ccd130873b89b35b",
+      "title": "Hơn 401.600 lượt khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam trong 3 ngày - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWY1MU1BSUVJc3ExQldHcUNralhQWXc5Y3JnRmVOOHpQNGRPMVV5X2NMRWtWMnpCbVBla2RKMDhCMU1NUmxETDRkYzBWYTNPZmJZQ3dOcDh5X2FlanFnbXowRFhnTmxJdzZ4SnNzNm5BYzJOaXB2SDZlZ1Q5eE5IXzk4RlVSVjVVd3VSQXZvYl9zVWc0aFk1NUVUZFpBZVJxdDRaOHJ0Q1ZQcjhpVFJqNFVHcHlBendzM19TcmxR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWY1MU1BSUVJc3ExQldHcUNralhQWXc5Y3JnRmVOOHpQNGRPMVV5X2NMRWtWMnpCbVBla2RKMDhCMU1NUmxETDRkYzBWYTNPZmJZQ3dOcDh5X2FlanFnbXowRFhnTmxJdzZ4SnNzNm5BYzJOaXB2SDZlZ1Q5eE5IXzk4RlVSVjVVd3VSQXZvYl9zVWc0aFk1NUVUZFpBZVJxdDRaOHJ0Q1ZQcjhpVFJqNFVHcHlBendzM19TcmxR?oc=5",
+      "publisher": "Laodong.vn",
+      "source_name": "Laodong.vn",
+      "published_at": "2026-12-12T13:53:18+00:00",
+      "description": "Hơn 401.600 lượt khách tham quan Triển lãm Quốc phòng quốc tế Việt Nam trong 3 ngày &nbsp;&nbsp; Laodong.vn",
+      "category": "Khác",
+      "status": "candidate",
+      "discovered_at": "2026-12-17T23:45:24.026256+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    "lịch sự kiện Hà Nội: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "note": "Bài viết tìm thấy từ Google News RSS. Cần mở nguồn và xác minh ngày/địa điểm trước khi coi là sự kiện."
 }
